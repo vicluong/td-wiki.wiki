@@ -8,7 +8,7 @@ https://github.com/PixarAnimationStudios/OpenUSD
 Remedy Entertainment Github Guidebook
 https://remedy-entertainment.github.io/USDBook/index.html 
 
-<img width="1196" height="820" alt="image" src="https://github.com/user-attachments/assets/024f06e8-f321-40c0-befe-9b20f7603248" />
+<img alt="image" src="https://github.com/user-attachments/assets/024f06e8-f321-40c0-befe-9b20f7603248" />
 
 # Useful Commands
 ### Create Stage with New Layer
