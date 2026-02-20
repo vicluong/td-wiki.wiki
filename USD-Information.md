@@ -25,7 +25,6 @@ Spacing
 
 https://github.com/Autodesk/maya-usd/blob/dev/lib/mayaUsd/commands/Readme.md
 
-
 # Useful Maya Commands
 ### Create Stage with New Layer
 ```python
@@ -43,7 +42,7 @@ proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```python
 from pxr import Usd, UsdGeom
 
-# Create a new stage
+# Create a new USD(A) file
 stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\Hello.usd')
 
 # Define a transformation primitive (container)
@@ -55,6 +54,9 @@ spherePrim = UsdGeom.Sphere.Define(stage, '/hello/world')
 # Save the stage
 stage.GetRootLayer().Save()
 ```
+Note:  
+When made like this, USDA can be read like a text file. USD can't.
+
 ### Importing a USD file as Maya nodes
 ```python
 import maya.cmds as cmds
