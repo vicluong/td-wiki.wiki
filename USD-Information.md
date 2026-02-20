@@ -10,7 +10,7 @@ https://remedy-entertainment.github.io/USDBook/index.html
 
 <img  width="720" height="500" alt="image" src="https://github.com/user-attachments/assets/024f06e8-f321-40c0-befe-9b20f7603248" />
 
-# Useful Commands
+# Useful Maya Commands
 ### Create Stage with New Layer
 ```python
 import mayaUsd_createStageWithNewLayer; 
