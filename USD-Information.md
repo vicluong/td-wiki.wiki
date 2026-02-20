@@ -72,6 +72,7 @@ for basePrim in basePrims:
         if prim_ref.IsA(Tf.Type.FindByName('UsdGeomMesh')):
             print(prim_ref.GetPath())
 ```
+### Add a Maya object to the stage
 
 ## Import / Export Commands
 ### Create a new USD file
@@ -111,7 +112,6 @@ cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ```
 ### Exporting a file
 
-### Add an object to the stage
 ### Import a specific object and place it in the stage
 ### Replace an object's attributes
 ### Check whether or not a file is empty / missing
