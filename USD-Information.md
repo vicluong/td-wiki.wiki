@@ -115,3 +115,38 @@ cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ### Import a specific object and place it in the stage
 ### Replace an object's attributes
 ### Check whether or not a file is empty / missing
+
+## Testing Code
+```python
+from pxr import Usd, Tf 
+import maya.cmds as cmds 
+basePrims = cmds.ls(type = "mayaUsdProxyShapeBase") 
+for basePrim in basePrims: 
+    path = cmds.getAttr(basePrim + ".filePath") 
+    stage_ref = Usd.Stage.Open(path) 
+    for prim_ref in stage_ref.Traverse(): 
+        print(prim_ref)
+        print(prim_ref.GetPath())
+        print("Prim:", prim_ref.GetPath())
+            
+        # Print type name
+        print("  Type:", prim_ref.GetTypeName())
+        
+        # Print all attributes
+        for attr in prim_ref.GetAuthoredAttributes():
+            print(f"    Attribute: {attr.GetName()} ({attr.GetTypeName()})")
+        
+        # Print all properties (attributes + relationships)
+        print("    All properties:", prim_ref.GetPropertyNames())
+        
+        if prim_ref.GetTypeName() == "Sphere":
+            print("Success")
+            attrName = "radius"
+            attr = prim_ref.GetAttribute(attrName)
+            print(attr.Get())
+            
+            attrName2 = "orientation"
+            attr2 = prim_ref.GetAttribute(attrName2)
+            print(attr2.Get())
+
+```
