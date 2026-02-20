@@ -5,7 +5,10 @@ Learning basic USD / watching tutorials (1 hour)
 Trying to install USDView (30 min)
 Fixing Maya (15 min)
 Setting up the wiki (45 min)
-Learning/Looking at documentation (2 hour)
+Learning/Looking at documentation (3 hour)
+
+#### Problems / Took longer than expected
+Able to induce change within Maya to USD objects BUT unable to find the commands to affect its schema
 
 ### Goals
 Understand all basic USD terminology
