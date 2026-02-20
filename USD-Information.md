@@ -71,6 +71,22 @@ proxy = cmds.createNode("mayaUsdProxyShape", name="Kitchen_setShape")
 cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ```
 ### Exporting a file
+### Get all USD prims in a scene
+```python
+from pxr import Usd, Tf
+import maya.cmds as cmds
+
+basePrims = cmds.ls(type = "mayaUsdProxyShapeBase")
+
+for basePrim in basePrims:
+    path = cmds.getAttr(basePrim + ".filePath")
+    
+    stage_ref = Usd.Stage.Open(path)
+    
+    for prim_ref in stage_ref.Traverse():
+        if prim_ref.IsA(Tf.Type.FindByName('UsdGeomMesh')):
+            print(prim_ref.GetPath())
+```
 ### Add an object to the stage
 ### Import a specific object and place it in the stage
 ### Replace an object's attributes
