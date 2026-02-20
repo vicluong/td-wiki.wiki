@@ -8,7 +8,7 @@ Setting up the wiki (45 min)
 Learning/Looking at documentation (3 hour)
 
 #### Problems / Took longer than expected
-Documentation is either in odd documentation or all over different forums
+Documentation is either in odd/bad documentation or all over different forums
 Able to induce change within Maya to USD objects BUT unable to find the commands to affect its schema
 
 ### Goals
