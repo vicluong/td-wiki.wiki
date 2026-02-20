@@ -72,6 +72,24 @@ file_path = r"F:/.../Kitchen_set.usd"
 proxy = cmds.createNode("mayaUsdProxyShape", name="Kitchen_setShape")
 cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ```
+### Prim-related commands
+```python
+from pxr import Usd, UsdGeom
+
+# Create a new USD file and create a sphere prim
+stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\HelloWorldRedux.usd')
+xform = stage.DefinePrim('/hello', 'Xform')
+sphere = stage.DefinePrim('/hello/world', 'Sphere')
+stage.GetRootLayer().Save()
+
+# Get prim at given path
+xform = stage.GetPrimAtPath('/hello')
+sphere = stage.GetPrimAtPath('/hello/world')
+
+# Print the list of properties of the provided prim
+print(xform.GetPropertyNames())
+print(sphere.GetPropertyNames())
+```
 ### Exporting a file
 ### Get all USD prims in a scene
 ```python
