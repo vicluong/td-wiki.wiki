@@ -39,12 +39,12 @@ import maya.cmds as cmds
 
 proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```
-### Create a new USDA file
+### Create a new USD file
 ```python
 from pxr import Usd, UsdGeom
 
 # Create a new stage
-stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\Hello.usda')
+stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\Hello.usd')
 
 # Define a transformation primitive (container)
 xformPrim = UsdGeom.Xform.Define(stage, '/hello')
