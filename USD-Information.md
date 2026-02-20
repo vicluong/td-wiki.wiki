@@ -38,6 +38,42 @@ import maya.cmds as cmds
 
 proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```
+## Prim-related commands
+```python
+from pxr import Usd, UsdGeom
+
+# Create a new USD file and create a sphere prim
+stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\HelloWorldRedux.usd')
+xform = stage.DefinePrim('/hello', 'Xform')
+sphere = stage.DefinePrim('/hello/world', 'Sphere')
+stage.GetRootLayer().Save()
+
+# Get prim at given path
+xform = stage.GetPrimAtPath('/hello')
+sphere = stage.GetPrimAtPath('/hello/world')
+
+# Print the list of properties of the provided prim
+print(xform.GetPropertyNames())
+print(sphere.GetPropertyNames())
+```
+### Get all USD prims in a scene
+```python
+from pxr import Usd, Tf
+import maya.cmds as cmds
+
+basePrims = cmds.ls(type = "mayaUsdProxyShapeBase")
+
+for basePrim in basePrims:
+    path = cmds.getAttr(basePrim + ".filePath")
+    
+    stage_ref = Usd.Stage.Open(path)
+    
+    for prim_ref in stage_ref.Traverse():
+        if prim_ref.IsA(Tf.Type.FindByName('UsdGeomMesh')):
+            print(prim_ref.GetPath())
+```
+
+## Import / Export Commands
 ### Create a new USD file
 ```python
 from pxr import Usd, UsdGeom
@@ -63,6 +99,7 @@ import maya.cmds as cmds
 
 cmds.mayaUSDImport(file="F:\...\Kitchen_set.usd")
 ```
+
 ### Referencing a USD file to act as USD prims
 ```python
 import maya.cmds as cmds
@@ -72,41 +109,8 @@ file_path = r"F:/.../Kitchen_set.usd"
 proxy = cmds.createNode("mayaUsdProxyShape", name="Kitchen_setShape")
 cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ```
-### Prim-related commands
-```python
-from pxr import Usd, UsdGeom
-
-# Create a new USD file and create a sphere prim
-stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\HelloWorldRedux.usd')
-xform = stage.DefinePrim('/hello', 'Xform')
-sphere = stage.DefinePrim('/hello/world', 'Sphere')
-stage.GetRootLayer().Save()
-
-# Get prim at given path
-xform = stage.GetPrimAtPath('/hello')
-sphere = stage.GetPrimAtPath('/hello/world')
-
-# Print the list of properties of the provided prim
-print(xform.GetPropertyNames())
-print(sphere.GetPropertyNames())
-```
 ### Exporting a file
-### Get all USD prims in a scene
-```python
-from pxr import Usd, Tf
-import maya.cmds as cmds
 
-basePrims = cmds.ls(type = "mayaUsdProxyShapeBase")
-
-for basePrim in basePrims:
-    path = cmds.getAttr(basePrim + ".filePath")
-    
-    stage_ref = Usd.Stage.Open(path)
-    
-    for prim_ref in stage_ref.Traverse():
-        if prim_ref.IsA(Tf.Type.FindByName('UsdGeomMesh')):
-            print(prim_ref.GetPath())
-```
 ### Add an object to the stage
 ### Import a specific object and place it in the stage
 ### Replace an object's attributes
