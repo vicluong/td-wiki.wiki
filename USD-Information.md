@@ -10,6 +10,22 @@ https://remedy-entertainment.github.io/USDBook/index.html
 
 <img  width="720" height="500" alt="image" src="https://github.com/user-attachments/assets/024f06e8-f321-40c0-befe-9b20f7603248" />
 
+Spacing   
+  
+  
+| Class Name                     | Example Real Cmd Name    | Purpose                                |
+| ------------------------------ | ------------------------ | -------------------------------------- |
+| MayaUSDImportCommand           | mayaUSDImport            | Command to import from a USD file      |
+| MayaUSDExportCommand           | mayaUSDExport            | Command to export into a USD file      |
+| MayaUSDListShadingModesCommand | mayaUSDListShadingModes  | Command to get available shading modes |
+| EditTargetCommand              | mayaUsdEditTarget        | Command to set or get the edit target  |
+| LayerEditorCommand             | mayaUsdLayerEditor       | Manipulate layers                      |
+| LayerEditorWindowCommand       | mayaUsdLayerEditorWindow | Open or manipulate the layer window    |
+| SchemaCommand                  | mayaUsdSchema            | Manipulate prim schemas                |
+
+https://github.com/Autodesk/maya-usd/blob/dev/lib/mayaUsd/commands/Readme.md
+
+
 # Useful Maya Commands
 ### Create Stage with New Layer
 ```python
@@ -39,11 +55,20 @@ spherePrim = UsdGeom.Sphere.Define(stage, '/hello/world')
 # Save the stage
 stage.GetRootLayer().Save()
 ```
-### Importing a file
+### Importing a USD file as Maya nodes
 ```python
 import maya.cmds as cmds
 
-cmds.mayaUSDImport(file="F:\Maya Projects\Learning USD\Kitchen_set\Kitchen_set.usd")
+cmds.mayaUSDImport(file="F:\...\Kitchen_set.usd")
+```
+### Referencing a USD file to act as USD prims
+```python
+import maya.cmds as cmds
+
+file_path = r"F:/.../Kitchen_set.usd"
+
+proxy = cmds.createNode("mayaUsdProxyShape", name="Kitchen_setShape")
+cmds.setAttr(proxy + ".filePath", file_path, type="string")
 ```
 ### Exporting a file
 ### Add an object to the stage
