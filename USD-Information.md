@@ -45,3 +45,8 @@ import maya.cmds as cmds
 
 cmds.mayaUSDImport(file="F:\Maya Projects\Learning USD\Kitchen_set\Kitchen_set.usd")
 ```
+### Exporting a file
+### Add an object to the stage
+### Import a specific object and place it in the stage
+### Replace an object's attributes
+### Check whether or not a file is empty / missing
