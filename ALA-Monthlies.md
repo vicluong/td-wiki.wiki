@@ -5,7 +5,7 @@ Understand all basic USD terminology
 
 Able to import files
 
-To-Do:
+### To-Do:
 Can check whether or not a file is empty/missing  
 Able to export files  
 Able to add objects into the stage  
