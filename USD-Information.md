@@ -56,7 +56,7 @@ sphere = stage.GetPrimAtPath('/hello/world')
 print(xform.GetPropertyNames())
 print(sphere.GetPropertyNames())
 ```
-### Get all USD prims in a scene
+### Get all USD geo prims in a scene
 ```python
 from pxr import Usd, Tf
 import maya.cmds as cmds
