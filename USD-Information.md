@@ -18,3 +18,25 @@ import maya.cmds as cmds
 
 proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```
+### Create a new USDA file
+```python
+from pxr import Usd, UsdGeom
+
+# Create a new stage
+stage = Usd.Stage.CreateNew('F:\Maya Projects\Learning USD\Hello.usda')
+
+# Define a transformation primitive (container)
+xformPrim = UsdGeom.Xform.Define(stage, '/hello')
+
+# Define a sphere primitive under the xform
+spherePrim = UsdGeom.Sphere.Define(stage, '/hello/world')
+
+# Save the stage
+stage.GetRootLayer().Save()
+```
+### Importing a file
+```python
+import maya.cmds as cmds
+
+cmds.mayaUSDImport(file="F:\Maya Projects\Learning USD\Kitchen_set\Kitchen_set.usd")
+```
