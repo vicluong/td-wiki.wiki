@@ -150,3 +150,22 @@ for basePrim in basePrims:
             print(attr2.Get())
 
 ```
+```python
+from pxr import Usd, Tf 
+import maya.cmds as cmds 
+basePrims = cmds.ls(type = "mayaUsdProxyShapeBase") 
+for basePrim in basePrims: 
+    path = cmds.getAttr(basePrim + ".filePath") 
+    stage_ref = Usd.Stage.Open(path) 
+    for prim_ref in stage_ref.Traverse(): 
+        print(prim_ref)
+        print(prim_ref.GetPath())
+        print("Prim:", prim_ref.GetPath())
+        hello = prim_ref
+            
+        # Print type name
+        print("  Type:", prim_ref.GetTypeName())
+        
+        UsdGeom.XformCommonAPI(hello).SetTranslate((4, 5, 6))
+
+```
