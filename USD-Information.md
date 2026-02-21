@@ -25,6 +25,9 @@ Spacing
 
 https://github.com/Autodesk/maya-usd/blob/dev/lib/mayaUsd/commands/Readme.md
 
+USD API
+https://openusd.org/release/api/class_usd_references.html
+
 # Useful Maya Commands
 ### Create Stage with New Layer
 ```python
