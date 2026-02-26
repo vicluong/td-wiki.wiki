@@ -56,7 +56,11 @@ base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
     for base_prim in base_prims:
         stage = mayaUsd.lib.GetPrim(base_prim).GetStage()
 ```
-
+OR
+```python
+for n in cmds.ls(type="mayaUsdProxyShape"):
+    stage = mayaUsdUfe.getStage(cmds.ls(n, long=True)[0])
+```
 ## Prim-related commands
 ```python
 from pxr import Usd, UsdGeom
