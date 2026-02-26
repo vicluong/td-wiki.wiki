@@ -48,7 +48,7 @@ for base_prim in cmds.ls(type="mayaUsdProxyShape"):
     stage = mayaUsdUfe.getStage(cmds.ls(base_prim, long=True)[0])
 ```
 OR
-If prim already known
+If prim is already known  
 Interchangeable with first one
 ```python
 for base_prim in cmds.ls(type="mayaUsdProxyShapeBase"):
