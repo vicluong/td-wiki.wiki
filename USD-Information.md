@@ -41,6 +41,22 @@ import maya.cmds as cmds
 
 proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```
+## Getting a stage reference
+```
+base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
+
+for base_prim in base_prims:
+    base_path = cmds.getAttr(base_prim + ".filePath")
+    stage = Usd.Stage.Open(base_path)
+```
+OR
+```
+base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
+
+    for base_prim in base_prims:
+        stage = mayaUsd.lib.GetPrim(base_prim).GetStage()
+```
+
 ## Prim-related commands
 ```python
 from pxr import Usd, UsdGeom
