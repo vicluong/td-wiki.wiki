@@ -58,8 +58,8 @@ base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
 ```
 OR
 ```python
-for n in cmds.ls(type="mayaUsdProxyShape"):
-    stage = mayaUsdUfe.getStage(cmds.ls(n, long=True)[0])
+for base_prim in cmds.ls(type="mayaUsdProxyShape"):
+    stage = mayaUsdUfe.getStage(cmds.ls(base_prim, long=True)[0])
 ```
 ## Prim-related commands
 ```python
