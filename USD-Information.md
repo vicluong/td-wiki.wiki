@@ -42,7 +42,7 @@ import maya.cmds as cmds
 proxyShape = cmds.createNode('mayaUsdProxyShape')
 ```
 ## Getting a stage reference
-```
+```python
 base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
 
 for base_prim in base_prims:
@@ -50,7 +50,7 @@ for base_prim in base_prims:
     stage = Usd.Stage.Open(base_path)
 ```
 OR
-```
+```python
 base_prims = cmds.ls(type="mayaUsdProxyShapeBase")
 
     for base_prim in base_prims:
