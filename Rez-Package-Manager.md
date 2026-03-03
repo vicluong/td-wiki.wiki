@@ -1,5 +1,5 @@
 # General Information
-Mainly used in VFX and animation to manage pipelines
+Mainly used in VFX and animation to manage pipelines  
 https://github.com/AcademySoftwareFoundation/rez
 
 # Common Commands
