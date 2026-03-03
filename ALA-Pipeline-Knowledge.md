@@ -3,7 +3,7 @@
 ```python
 cmds.evalDeferred(maya_pipeline.maya_startup.run)
 ```
-leads into 
+leads into  
 2. maya_startup.py
 - (In Order)
 - Callbacks
