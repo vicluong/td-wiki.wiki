@@ -26,3 +26,5 @@ Able to import objects and replace their link with a new one
 Overarching goals:
 Learn the fundamentals and understand the mechanics necessary for the next self-learning day
 
+## Week 3
+
