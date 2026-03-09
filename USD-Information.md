@@ -1,12 +1,15 @@
 # Documentation and Information
-Official USD(View) documentation
+Official USD(View) documentation  
 https://openusd.org/release/index.html 
 
-OpenUSD Github
+OpenUSD Github  
 https://github.com/PixarAnimationStudios/OpenUSD 
 
-Remedy Entertainment Github Guidebook
+Remedy Entertainment Github Guidebook  
 https://remedy-entertainment.github.io/USDBook/index.html 
+
+Nvidia Omniverse USD Documnentation  
+https://docs.omniverse.nvidia.com/kit/docs/pxr-usd-api/latest/pxr/Usd.html
 
 <img  width="720" height="500" alt="image" src="https://github.com/user-attachments/assets/024f06e8-f321-40c0-befe-9b20f7603248" />
 
