@@ -1,4 +1,7 @@
 # maya_pipeline
+ALA Pipeline Example  
+https://tdvault.jonahnewton.com.au/Maya/MayaUSDOverrides/README/
+
 1. userSetUp.py
 ```python
 cmds.evalDeferred(maya_pipeline.maya_startup.run)
