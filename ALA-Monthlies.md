@@ -27,4 +27,10 @@ Overarching goals:
 Learn the fundamentals and understand the mechanics necessary for the next self-learning day
 
 ## Week 3
+t
 
+## Week 4
+Case edges
+- No input for reference path when confirming
+- Invalid reference path (wrong extension instead of usd or usda
+- Multiple references for one prim
