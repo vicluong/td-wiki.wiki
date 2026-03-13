@@ -30,6 +30,8 @@ Learn the fundamentals and understand the mechanics necessary for the next self-
 t
 
 ## Week 4
+- Added the ability to select objects through the table itself
+
 Case edges
 - No input for reference path when confirming
 - Invalid reference path (wrong extension instead of usd or usda
