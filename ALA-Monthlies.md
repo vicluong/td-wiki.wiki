@@ -34,6 +34,8 @@ t
 
 Case edges
 - No project set
+- No USD in the scene
+- Two or more USD in the scene
 - No input for reference path when confirming
 - Invalid reference path (wrong extension instead of usd or usda
 - Multiple references for one prim
