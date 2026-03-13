@@ -33,6 +33,7 @@ t
 - Added the ability to select objects through the table itself
 
 Case edges
+- No project set
 - No input for reference path when confirming
 - Invalid reference path (wrong extension instead of usd or usda
 - Multiple references for one prim
