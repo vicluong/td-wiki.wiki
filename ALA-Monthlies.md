@@ -36,6 +36,7 @@ Pre-reqs:
 - Clean-up code
 - Auto-linking (Button up top)
 - Auto find latest version (Button on top)
+- Grant option to use relative where available vs absolute path
 #### Case edges
 - Two or more USD in the scene
  - Could add separations in the table for each USD object
@@ -43,7 +44,7 @@ Pre-reqs:
 #### Additional Completions
 - Added the ability to select objects through the table itself
   - Focus is more for selecting through outliner than focusing on where it was prior
-- Utilises ./ where applicable
+- Utilises relative path (./) where applicable
 #### Edge cases - Complete
 - No project set
 - No USD in the scene
