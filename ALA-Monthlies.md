@@ -37,8 +37,9 @@ Pre-reqs:
 - Auto find latest version (Button on top)
 #### Case edges
 - Two or more USD in the scene
-- Could add separations for each USD object
+ - Could add separations in the table for each USD object
 - Multiple references for one prim
+- Confirming reference change when the main folder haws been changed but not pressed to refresh references
 #### Additional Completions
 - Added the ability to select objects through the table itself
  - Focus is more for selecting through outliner than focusing on where it was prior
