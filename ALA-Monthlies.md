@@ -30,10 +30,11 @@ Learn the fundamentals and understand the mechanics necessary for the next self-
 t
 
 ## Week 4
-- Added the ability to select objects through the table itself
 #### Case edges
 - Two or more USD in the scene
 - Multiple references for one prim
+#### Additional Completions
+- Added the ability to select objects through the table itself
 #### Case edges - Complete
 - No project set
 - No USD in the scene
