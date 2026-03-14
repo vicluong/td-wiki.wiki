@@ -39,6 +39,7 @@ Pre-reqs:
 - Record a video
 - Clean-up code
 - Rename everything correctly (Change "Missing References to Missing References & Variants") & Change Icons
+- (Maybe) Finish Select Prim Through Table
 #### Edge cases
 - Done for now
 #### Additional Completions
