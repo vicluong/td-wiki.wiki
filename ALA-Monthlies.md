@@ -33,6 +33,7 @@ t
 Pre-reqs:
 - ???
 #### To-Do:
+- Clean-up code
 - Auto-linking (Button up top)
 - Auto find latest version (Button on top)
 #### Case edges
