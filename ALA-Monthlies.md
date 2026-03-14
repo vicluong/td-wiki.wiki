@@ -32,19 +32,22 @@ t
 ## Week 4
 Pre-reqs:
 - ???
-- Select the folder of where the assets normally specifyfor the given stages
+- Must select the folder of where the assets normally specify for the given stages
   - Due to how two folders with folders within them can have the same name, meaning they could replicate each other if done from the highest folder in the hierarchy
+- Variant search is for if the default variant is invalid
 #### To-Do:
 - Clean-up code
-- Auto-linking (Button up top)
-- Auto find latest version (Button on top)
-- Grant option to use relative where available vs absolute path
+- Auto-linking (Button up top) (References only)
+- Auto find latest version (Button on top) (References only)
+- Grant option to use relative where available vs absolute path (Button) (References only)
+- Rename everything ocrrectly (Change "Missing References to Missing References & Variants")
 #### Edge cases
 - Done for now
 #### Additional Completions
 - Added the ability to select objects through the table itself
   - Focus is more for selecting through outliner than focusing on where it was prior
 - Utilises relative path (./) where applicable
+- Add the ability to fix missing variants
 #### Edge cases - Complete
 - No project set
 - No USD in the scene
@@ -54,3 +57,5 @@ Pre-reqs:
 - Two or more USD in the scene
   - Could add separations in the table for each USD object
 - Multiple references for one prim
+#### Notes
+- Took a lot of time to finish allowing for the ability to search through multiple stages and/or multiple references within one prim
