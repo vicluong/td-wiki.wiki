@@ -36,6 +36,7 @@ Pre-reqs:
   - Due to how two folders with folders within them can have the same name, meaning they could replicate each other if done from the highest folder in the hierarchy
 - Variant search is for if the default variant is invalid
 #### To-Do:
+- Record a video
 - Clean-up code
 - Rename everything ocrrectly (Change "Missing References to Missing References & Variants")
 #### Edge cases
