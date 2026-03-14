@@ -31,11 +31,11 @@ t
 
 ## Week 4
 - Added the ability to select objects through the table itself
-
-Case edges
-- No project set
-- No USD in the scene
+#### Case edges
 - Two or more USD in the scene
 - No input for reference path when confirming
-- Invalid reference path (wrong extension instead of usd or usda
+- Invalid reference path (wrong extension instead of usd or usda)
 - Multiple references for one prim
+#### Case edges - Complete
+- No project set
+- No USD in the scene
