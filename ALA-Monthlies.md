@@ -39,7 +39,7 @@ Pre-reqs:
 - Grant option to use relative where available vs absolute path
 #### Edge cases
 - Two or more USD in the scene
- - Could add separations in the table for each USD object
+  - Could add separations in the table for each USD object
 - Multiple references for one prim
 #### Additional Completions
 - Added the ability to select objects through the table itself
