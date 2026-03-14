@@ -37,7 +37,7 @@ Pre-reqs:
 - Auto-linking (Button up top)
 - Auto find latest version (Button on top)
 - Grant option to use relative where available vs absolute path
-#### Case edges
+#### Edge cases
 - Two or more USD in the scene
  - Could add separations in the table for each USD object
 - Multiple references for one prim
