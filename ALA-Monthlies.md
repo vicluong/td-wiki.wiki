@@ -41,6 +41,7 @@ Pre-reqs:
 - Multiple references for one prim
 #### Additional Completions
 - Added the ability to select objects through the table itself
+ - Focus is more for selecting through outliner than focusing on where it was prior
 #### Case edges - Complete
 - No project set
 - No USD in the scene
