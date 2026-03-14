@@ -38,7 +38,7 @@ Pre-reqs:
 #### To-Do:
 - Record a video
 - Clean-up code
-- Rename everything ocrrectly (Change "Missing References to Missing References & Variants")
+- Rename everything correctly (Change "Missing References to Missing References & Variants") & Change Icons
 #### Edge cases
 - Done for now
 #### Additional Completions
