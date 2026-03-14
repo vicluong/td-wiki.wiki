@@ -59,4 +59,5 @@ Pre-reqs:
 - Multiple references for one prim
 #### Notes
 - Took a lot of time to finish allowing for the ability to search through multiple stages and/or multiple references within one prim
+- Auto-Find feature assumes that file name is still correct
 - Not enough time to make -> Auto find latest version (Button on top) (References only)
