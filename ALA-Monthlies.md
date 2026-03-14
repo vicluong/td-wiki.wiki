@@ -32,7 +32,7 @@ t
 ## Week 4
 Pre-reqs:
 - ???
-- Select the folder of where the assets normally specify
+- Select the folder of where the assets normally specifyfor the given stages
   - Due to how two folders with folders within them can have the same name, meaning they could replicate each other if done from the highest folder in the hierarchy
 #### To-Do:
 - Clean-up code
