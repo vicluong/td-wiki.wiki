@@ -32,6 +32,9 @@ t
 ## Week 4
 Pre-reqs:
 - ???
+#### To-Do:
+- Auto-linking (Button up top)
+- Auto find latest version (Button on top)
 #### Case edges
 - Two or more USD in the scene
 - Could add separations for each USD object
