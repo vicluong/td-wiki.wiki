@@ -38,6 +38,7 @@ Pre-reqs:
 #### To-Do:
 - Record a video
 - Clean-up code
+  - Get rid of old code & unnecessary/obsolete variables
 - Rename everything correctly (Change "Missing References to Missing References & Variants") & Change Icons
 - (Perhaps) Change Terminology - Find -> Fix / Missing -> Bad 
 - (Maybe) Finish Select Prim Through Table
