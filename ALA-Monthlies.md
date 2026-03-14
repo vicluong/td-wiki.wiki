@@ -30,8 +30,11 @@ Learn the fundamentals and understand the mechanics necessary for the next self-
 t
 
 ## Week 4
+Pre-reqs:
+- ???
 #### Case edges
 - Two or more USD in the scene
+- Could add separations for each USD object
 - Multiple references for one prim
 #### Additional Completions
 - Added the ability to select objects through the table itself
