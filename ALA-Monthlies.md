@@ -37,9 +37,6 @@ Pre-reqs:
 - Variant search is for if the default variant is invalid
 #### To-Do:
 - Clean-up code
-- Auto-linking (Button up top) (References only)
-- Auto find latest version (Button on top) (References only)
-- Grant option to use relative where available vs absolute path (Button) (References only)
 - Rename everything ocrrectly (Change "Missing References to Missing References & Variants")
 #### Edge cases
 - Done for now
@@ -48,6 +45,8 @@ Pre-reqs:
   - Focus is more for selecting through outliner than focusing on where it was prior
 - Utilises relative path (./) where applicable
 - Add the ability to fix missing variants
+- Auto-linking (Button up top) (References only)
+- Grant option to use relative where available vs absolute path (Button) (References only)
 #### Edge cases - Complete
 - No project set
 - No USD in the scene
@@ -59,3 +58,4 @@ Pre-reqs:
 - Multiple references for one prim
 #### Notes
 - Took a lot of time to finish allowing for the ability to search through multiple stages and/or multiple references within one prim
+- Not enough time to make -> Auto find latest version (Button on top) (References only)
