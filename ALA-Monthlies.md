@@ -64,3 +64,21 @@ Pre-reqs:
 - Took a lot of time to finish allowing for the ability to search through multiple stages and/or multiple references within one prim
 - Auto-Find feature assumes that file name is still correct
 - Not enough time to make -> Auto find latest version (Button on top) (References only)
+# Monthly 2
+## Week 1
+### What I Did
+- More tutorials on Houdini (general not Python-related)
+- Tutorials on crowd sim in Houdini
+- Light research into crowd sim in general
+### Questions
+What is the standard pipeline regarding USD?
+- Maya/Mari into Houdini?
+- Maya and Houdini into Katana?
+- How are things saved into the pipeline at ALA?
+  - Couldn't find the file that the FX team were working on
+### Links
+https://tokeru.com/cgwiki/HoudiniCrowd.html
+https://www.youtube.com/watch?v=aNO3NOIxYJU&list=PLXNFA1EysfYn5uB5YcogIok50AcwojgEW
+https://www.youtube.com/watch?v=MQy8RRumQtE
+https://www.sidefx.com/tutorials/usd-basics-with-solaris/
+https://www.houdini-course.com/BASICS/692/379
