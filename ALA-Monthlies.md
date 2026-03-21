@@ -68,14 +68,16 @@ Pre-reqs:
 ## Week 1
 ### What I Did
 - More tutorials on Houdini (general not Python-related)
+  - I found myself just lacking basic understanding of any terminology so I just had to step back for a moment
 - Tutorials on crowd sim in Houdini
 - Light research into crowd sim in general
   - MASSIVE and Golaem (M&E Collection)
   - Both of which would require extra payment
 ### What I Learnt / Terminology
-- Crowds
+- Houdini Crowds
   - Agents (Packed primitives)
-  -
+- Crowds (How did MASSIVE do it)
+  - 
 ### Questions / Struggles
 What EXACTLY did Raph say wasn't integrated into the pipeline?
 - Can't the FX do it themselves like any other USD file?
