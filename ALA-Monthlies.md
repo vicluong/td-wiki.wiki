@@ -90,7 +90,7 @@ What is the standard pipeline IN GENERAL regarding USD?
 - I already know how it works for each department. How does specifically data flow between departments?
 - Make a graph of it later
 ### Links
-Houdini - Crowd Docs
+Houdini - Crowd Docs  
 https://www.sidefx.com/docs/houdini/solaris/houdini_crowd_procedural.html
 
 CGWiki - Crowds  
@@ -99,10 +99,10 @@ https://tokeru.com/cgwiki/HoudiniCrowd.html
 Houdini - Crowds Playlist  
 https://www.youtube.com/watch?v=aNO3NOIxYJU&list=PLXNFA1EysfYn5uB5YcogIok50AcwojgEW
 
-Houdini - Crowds Interoperability (USD)
+Houdini - Crowds Interoperability (USD)  
 https://www.youtube.com/watch?v=MQy8RRumQtE
 
-Houdini - USD Basics
+Houdini - USD Basics  
 https://www.sidefx.com/tutorials/usd-basics-with-solaris/
 
 Houdini Course - Solaris Tutorial  
