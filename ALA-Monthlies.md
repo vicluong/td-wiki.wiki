@@ -70,15 +70,41 @@ Pre-reqs:
 - More tutorials on Houdini (general not Python-related)
 - Tutorials on crowd sim in Houdini
 - Light research into crowd sim in general
-### Questions
-What is the standard pipeline regarding USD?
+  - MASSIVE and Golaem (M&E Collection)
+  - Both of which would require extra payment
+### What I Learnt / Terminology
+- Crowds
+  - Agents (Packed primitives)
+  -
+### Questions / Struggles
+What EXACTLY did Raph say wasn't integrated into the pipeline?
+- Can't the FX do it themselves like any other USD file?
+What is the standard pipeline regarding USD at ALA?
 - Maya/Mari into Houdini?
 - Maya and Houdini into Katana?
+- Would FX ever be seen in Maya again or go straight into Katana?
 - How are things saved into the pipeline at ALA?
   - Couldn't find the file that the FX team were working on
+- I'd like to get some sort of USD file that combines a whole bunch of USD things?
+What is the standard pipeline IN GENERAL regarding USD?
+- I already know how it works for each department. How does specifically data flow between departments?
+- Make a graph of it later
 ### Links
+Houdini - Crowd Docs
+https://www.sidefx.com/docs/houdini/solaris/houdini_crowd_procedural.html
+
+CGWiki - Crowds  
 https://tokeru.com/cgwiki/HoudiniCrowd.html
+
+Houdini - Crowds Playlist  
 https://www.youtube.com/watch?v=aNO3NOIxYJU&list=PLXNFA1EysfYn5uB5YcogIok50AcwojgEW
+
+Houdini - Crowds Interoperability (USD)
 https://www.youtube.com/watch?v=MQy8RRumQtE
+
+Houdini - USD Basics
 https://www.sidefx.com/tutorials/usd-basics-with-solaris/
-https://www.houdini-course.com/BASICS/692/379
+
+Houdini Course - Solaris Tutorial  
+https://www.houdini-course.com/BASICS/692/379  
+
