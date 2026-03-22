@@ -77,6 +77,7 @@ Pre-reqs:
 - Houdini Crowds
   - Agents (Packed primitives)
 - Crowds (How did MASSIVE do it)
+<img width="2925" height="1623" alt="Screenshot 2026-03-23 070936" src="https://github.com/user-attachments/assets/af9d5e28-64e9-45b5-b672-72c144ef4eeb" />
 ### Questions / Struggles
 What EXACTLY did Raph say wasn't integrated into the pipeline?
 - Can't the FX do it themselves like any other USD file?
