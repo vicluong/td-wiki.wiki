@@ -92,6 +92,8 @@ What is the standard pipeline IN GENERAL regarding USD?
 - Make a graph of it later
 Unrelated
 - How are Maya Variant Sets made from the user's perspective? (I can program that)
+- https://github.com/Autodesk/maya-usd/discussions/1054 - This discussion states that there isn't currently a variant editor as of October 2024
+- People use Bifrost for USD Variant Sets
 ### Links
 Houdini - Crowd Docs  
 https://www.sidefx.com/docs/houdini/solaris/houdini_crowd_procedural.html
