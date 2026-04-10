@@ -115,3 +115,40 @@ https://www.sidefx.com/tutorials/usd-basics-with-solaris/
 Houdini Course - Solaris Tutorial  
 https://www.houdini-course.com/BASICS/692/379  
 
+## Week 2
+### Early Research & Considerations
+
+
+### Figma / Prototyping
+#### Without a DCC
+- Ability to create tasks/folders
+- Ability to add files to these folders from wherever
+- Need to be able to open this from somewhere - such as an .exe
+  - I need to either have the modules (e.g. PySide) installed already or have the module within the .exe
+  - E.g. A standalone desktop app
+
+#### With a DCC
+- Ability to add to 
+
+### What needs to be done?
+Start small. Build what is necessary. Expand from there.
+#### High Priority
+- Create a folder structure (manually) and figure out what the structure should look like with production
+- Create the ability to add folders/tasks to the project
+
+#### Middle/High Priority
+- Find a way to share this information with production quickly
+  - Would need coordination with production
+  - Needs much more research on my end
+  - While necessary, this can be saved for when the app is somewhat functional
+
+#### Middle Priority
+
+#### Low Priority
+
+
+### Questions
+
+
+
+
