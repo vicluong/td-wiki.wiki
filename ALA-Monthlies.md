@@ -171,6 +171,7 @@ For things that could be done sooner if I make good progress
 - ANY manipulation/creation of files must ensure that two people can't edit the file at the same time
   - For a VERY SIMPLE locking mechanism, consider the use of a .lock file - check if a .lock file exist before creating something (else provide an error)
   - Should I exclude saving over files to make things easier?
-
+- Click interaction only
+  - Pressing Enter should NOT activate anything - Too many buttons that it could activate
 
 
