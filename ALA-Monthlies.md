@@ -117,7 +117,10 @@ https://www.houdini-course.com/BASICS/692/379
 
 ## Week 3
 ### Early Research & Considerations
-
+What is my purpose in this project?
+- Allow for quicker file transfer and management
+- Allow for the creation of tools that could help the project
+- Coordinate with Production and provide them with information about all files
 
 ### Figma / Prototyping
 #### Without a DCC
@@ -146,6 +149,7 @@ For things that could be done sooner if I make good progress
   - Would need coordination with production
   - Needs much more research on my end
   - While necessary, this can be saved for when the app is somewhat functional
+  - Parse the information as either a readable text file OR something readable for another software (e.g. json)
 
 - Allow for the ability to add files like the DCC
   - Means I would need to research making the standalone app
