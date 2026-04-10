@@ -118,7 +118,7 @@ https://www.houdini-course.com/BASICS/692/379
 ## Week 3
 ### Early Research & Considerations
 What is my purpose in this project?
-- Allow for quicker file transfer and management
+- Allow for quicker file transfer that is supported by proper file organisation/management
 - Allow for the creation of tools that could help the project
 - Coordinate with Production and provide them with information about all files
 
