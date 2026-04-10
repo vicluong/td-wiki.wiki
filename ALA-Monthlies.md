@@ -115,7 +115,7 @@ https://www.sidefx.com/tutorials/usd-basics-with-solaris/
 Houdini Course - Solaris Tutorial  
 https://www.houdini-course.com/BASICS/692/379  
 
-## Week 2
+## Week 3
 ### Early Research & Considerations
 
 
@@ -128,27 +128,48 @@ https://www.houdini-course.com/BASICS/692/379
   - E.g. A standalone desktop app
 
 #### With a DCC
-- Ability to add to 
+- Ability to files to tasks
 
 ### What needs to be done?
 Start small. Build what is necessary. Expand from there.
 #### High Priority
 - Create a folder structure (manually) and figure out what the structure should look like with production
+
+#### Variable High Priority
+For things that could be done sooner if I make good progress
+- Create the app as a standalone
+  - Means I would need to research making the standalone app
+
 - Create the ability to add folders/tasks to the project
 
-#### Middle/High Priority
 - Find a way to share this information with production quickly
   - Would need coordination with production
   - Needs much more research on my end
   - While necessary, this can be saved for when the app is somewhat functional
 
+- Allow for the ability to add files like the DCC
+  - Means I would need to research making the standalone app
+
 #### Middle Priority
+- Make a Maya version of the tool
+  - Simple prototype
+    - Two buttons (for navigation) then pages (for selecting the task)
+    - Refresh button
+    - Export button
+  - Description file for the future that is just a text file describing what it is
+    - For simplicity's sake, it must be manually edited (but I can give it a template inside)
+    - Consider ability to edit within the GUI (with the need to press a button)
 
 #### Low Priority
 
 
-### Questions
+#### Really Little Priority
+- Assignment of Tasks
 
+### Concerns / Questions
+#### Guard rails
+- ANY manipulation/creation of files must ensure that two people can't edit the file at the same time
+  - For a VERY SIMPLE locking mechanism, consider the use of a .lock file - check if a .lock file exist before creating something (else provide an error)
 
 
 
