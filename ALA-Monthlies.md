@@ -150,6 +150,7 @@ For things that could be done sooner if I make good progress
   - Needs much more research on my end
   - While necessary, this can be saved for when the app is somewhat functional
   - Parse the information as either a readable text file OR something readable for another software (e.g. json)
+  - As simple as a text file for now
 
 - Allow for the ability to add files like the DCC
   - Means I would need to research making the standalone app
