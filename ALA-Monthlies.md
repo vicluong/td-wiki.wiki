@@ -165,7 +165,8 @@ For things that could be done sooner if I make good progress
     - Consider ability to edit within the GUI (with the need to press a button)
 
 #### Low Priority
-
+- Potential creation of a Discord/Slack bot to provide updates/send messages based on what is currently going on
+- Creation of some sort of excel spreadsheet IF the software/website for production doesn't have support for easy input of data
 
 #### Really Little Priority
 - Assignment of Tasks
@@ -177,5 +178,10 @@ For things that could be done sooner if I make good progress
   - Should I exclude saving over files to make things easier?
 - Click interaction only
   - Pressing Enter should NOT activate anything - Too many buttons that it could activate
+- Should I implement other guard rails like in Flow OR focus on other things that require priority?
+#### Extra Things
+- Provide the option to export in different file types
+  - Should I provide the option to export multiple different file types at the same time?
+
 
 
