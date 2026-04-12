@@ -168,6 +168,7 @@ For things that could be done sooner if I make good progress
 #### Low Priority
 - Potential creation of a Discord/Slack bot to provide updates/send messages based on what is currently going on
 - Creation of some sort of excel spreadsheet IF the software/website for production doesn't have support for easy input of data
+- Images seem hard to do - not worth it for their utility
 
 #### Really Little Priority
 - Assignment of Tasks
