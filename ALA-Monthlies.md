@@ -170,6 +170,7 @@ For things that could be done sooner if I make good progress
 
 #### Really Little Priority
 - Assignment of Tasks
+  - Seems difficult for not enough utility
 
 ### Concerns / Questions
 #### Guard rails
@@ -184,5 +185,4 @@ For things that could be done sooner if I make good progress
   - Should I provide the option to export multiple different file types at the same time?
 - Implement drag and drop for files in the standalone app?
   - Should I apply restrictions so that file types like .mb can only be uploaded in the DCC only?
-
 
