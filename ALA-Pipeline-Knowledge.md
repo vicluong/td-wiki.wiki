@@ -1,3 +1,12 @@
+# Organisation
+Sequence -> Shot -> Step -> Task
+
+E.g. lib01 -> lib01_010 -> animation -> animation
+
+Asset Type -> Asset -> Step -> Task
+
+E.g. prop -> propTest07 -> model -> model
+
 # maya_pipeline
 ALA Pipeline Example  
 https://tdvault.jonahnewton.com.au/Maya/MayaUSDOverrides/README/
