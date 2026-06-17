@@ -14,4 +14,14 @@ Used to build and locally install packages from source, managing the build proce
 ```
 rez env [insert_pipeline]
 ```
-Creates a temporary shell environment with the specified packages resolved and loaded.
+Creates a temporary shell environment with the specified packages resolved and loaded.  
+Sometimes, certain packages will have variants. To access those variants, you specify the version listed in the variant.
+E.g. 
+``` python 
+variants = [
+  [houdini-20.0],
+  [houdini-20.5, ocio-21]
+]
+rez env houdini_pipeline houdini-20.5
+```
+This will cause ocio-21 to be loaded
