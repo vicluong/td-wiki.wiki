@@ -18,6 +18,7 @@ leads into
 - Load Plugins
 - Load Shelves
 # shotgunEvents
+## Plugins
 https://developers.shotgridsoftware.com/python-api/reference.html#event-based-triggers
 
 Plugins placed in the correct folder will be called
