@@ -23,7 +23,8 @@ https://developers.shotgridsoftware.com/python-api/reference.html#event-based-tr
 Plugins placed in the correct folder will be called
 registerCallbacks() registers the callbacks
 matchevents determines what events will trigger the callback
-e.g. 
+
+E.g. 
 ```python
 def registerCallbacks(reg):
     # This plugin will run if one of the following event are detected:
