@@ -21,8 +21,10 @@ leads into
 https://developers.shotgridsoftware.com/python-api/reference.html#event-based-triggers
 
 Plugins placed in the correct folder will be called
+
 registerCallbacks() registers the callbacks
-matchevents determines what events will trigger the callback
+
+matchEvents determines what events will trigger the callback
 
 E.g. 
 ```python
