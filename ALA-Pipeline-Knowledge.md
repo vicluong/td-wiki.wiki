@@ -22,7 +22,7 @@ Plugins placed in the correct folder will be called
 registerCallbacks() registers the callbacks
 matchevents determines what events will trigger the callback
 e.g. 
-`
+```python
 def registerCallbacks(reg):
     # This plugin will run if one of the following event are detected:
     # 1. Task modified in a published file
@@ -31,4 +31,5 @@ def registerCallbacks(reg):
         'Shotgun_PublishedFile_Change': ['task']
     }
     
-    reg.registerCallback(SCRIPT_NAME, SCRIPT_KEY, onAssetUpdate, matchEvents, None)`
+    reg.registerCallback(SCRIPT_NAME, SCRIPT_KEY, onAssetUpdate, matchEvents, None)
+```
