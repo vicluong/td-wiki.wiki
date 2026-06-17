@@ -6,11 +6,11 @@ https://github.com/AcademySoftwareFoundation/rez
 ```
 rez build -ic
 ```  
+Used to build and locally install packages from source, managing the build process across different configurations (variants).  
+-ic = install (into local packages path) && clean build (removes previous build artifacts )
 
 <br>  
 
-Used to build and locally install packages from source, managing the build process across different configurations (variants).  
--ic = install (into local packages path) && clean build (removes previous build artifacts )
 ```
 rez env [insert_pipeline]
 ```
