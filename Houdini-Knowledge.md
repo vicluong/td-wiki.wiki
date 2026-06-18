@@ -45,3 +45,6 @@ This stream runs largely in parallel to manage the tracking and publishing of sc
 * **`localscheduler`**: Manages tasks that are set to run directly on your local workstation.
 * **`alatractorscheduler1`**: A scheduler designed to dispatch heavy tasks (like simulations and renders) to a studio render farm running Pixar's **Tractor**.
 * **`run_everything` (Merge)**: The final collector node. Because PDG evaluates from the bottom up, dirtying and cooking this single node forces the entire graph—simulating, rendering, reviewing, and publishing—to execute sequentially and automatically.
+
+# Terminology
+Dirtying - Clear any existing caches/frozen states (so the opposite)
