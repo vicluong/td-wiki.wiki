@@ -3,18 +3,12 @@ This is a **Houdini TOP (Task Operators / PDG)** graph designed to automate a pi
 
 Here is a breakdown of what each node in the graph does, organized by the functional sections labeled in your image.
 
----
-
 ## 1. Set Contexts (Top Section)
-
 * **`contextwedge1`**: This is a **Wedge** node. It creates multiple work items by iterating over a set of variables or attributes. In your case, it sets up the "contexts" (e.g., different shots, passes, assets, or lookdev variations) that drive the rest of the graph.
 * **`fetch_sims` (ROP Fetch)**: This node reaches outside of the TOP network to trigger a Simulation ROP (Render Operator) located at `/obj/work_area/CACHE_sim`. It ensures that any required underlying simulations are baked out first before rendering starts.
 * **`partition_by_context` (Partition by Attribute)**: This groups or bundles the incoming work items together based on a specific attribute (likely the context name). This prevents downstream steps from running out of sync.
 
----
-
 ## 2. Set Render Frame Range & Render (Left Branch)
-
 This stream handles the actual image generation and processing.
 
 * **`alafilter1`**: A Filter node used to isolate specific work items based on a condition (e.g., separating rendering tasks from publishing tasks, or filtering by a specific pass).
@@ -23,10 +17,7 @@ This stream handles the actual image generation and processing.
 * **`merge1`**: Combines parallel task items back into a single stream.
 * **`create_pass_attr` (Attribute Create)**: Generates a new attribute on the work items to specify or track which render pass or layer is being handled.
 
----
-
 ## 3. Review (Bottom Left Branch)
-
 Once images are rendered, this branch prepares them for human review.
 
 * **`ala_denoise1`**: A custom or studio-specific node that applies a denoising pass (like Intel OIDN or NVIDIA OptiX) to the freshly rendered images to clean up sampling noise.
@@ -36,10 +27,7 @@ Once images are rendered, this branch prepares them for human review.
 * **`partition_by_pass_per_context_main` (Partition by Attribute)**: Groups all the individual frames of a specific pass and context together into a single sequence batch.
 * **`submit_for_review` (ALA SG Review)**: A ShotGrid integration node. It takes the processed frame sequence, likely compiles it into a movie file, and uploads it to ShotGrid as a new **Version** for dailies review.
 
----
-
 ## 4. Publishes (Right Branch)
-
 This stream runs largely in parallel to manage the tracking and publishing of scene files, data caches, and final renders back into the studio database.
 
 * **`alafetch1`**: Fetches external data or files needed specifically for the publishing pipeline.
@@ -51,8 +39,6 @@ This stream runs largely in parallel to manage the tracking and publishing of sc
 * **`partition_by_pass_per_context` (Partition by Attribute)**: Groups the render paths together so they can be published as cohesive image sequences rather than individual frames.
 * **`copy_sg_sourcefile_attrs_to_renders` (Attribute Copy)**: Maps ShotGrid tracking data (like source version and source file attributes) onto the render tasks so the final images are correctly linked to the scene file that created them.
 * **`publish_renders` (ShotGrid Publish)**: Publishes the final rendered image sequences to ShotGrid, marking them as official project assets.
-
----
 
 ## 5. Network Schedulers & End (Far Right & Bottom)
 
