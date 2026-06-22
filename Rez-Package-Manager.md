@@ -12,10 +12,11 @@ Used to build and locally install packages from source, managing the build proce
 <br>  
 
 ```
-rez env [insert_pipeline]
+rez env [insert_packages]
 ```
 Creates a temporary shell environment with the specified packages resolved and loaded.  
-Sometimes, certain packages will have variants. To access those variants, you specify the version listed in the variant.
+Sometimes, certain packages will have variants. To access those variants, you specify the version listed in the variant.  
+It also allows you to call commands that can only be called when certain packages are available.
 E.g. 
 ``` python 
 variants = [
@@ -24,4 +25,4 @@ variants = [
 ]
 rez env houdini_pipeline houdini-20.5
 ```
-This will cause ocio-21 to be loaded
+This will cause ocio-21 to be loaded. It also allows for you to use the hython command that is used in the houdini_pipeline package.
