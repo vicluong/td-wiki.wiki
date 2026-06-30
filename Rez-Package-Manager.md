@@ -35,11 +35,13 @@ This will cause ocio-21 to be loaded. It also allows for you to use the hython c
 
 # Troubleshooting
 When troubleshooting, consider two things. Restarting things and comparing things.
+
 Restart:
 - Scene
 - DCC (e.g. Houdini)
 - Computer
   - For the ALA pipeline, restarting the computer restarts the server connection.
+
 Compare:
 - Logs
 - Env keys
