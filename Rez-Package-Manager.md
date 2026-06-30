@@ -2,6 +2,12 @@
 Mainly used in VFX and animation to manage pipelines  
 https://github.com/AcademySoftwareFoundation/rez
 
+rez is an environment builder/manager.
+
+All the packages already exist on disk so rez picks the ones needed at the time.
+
+What I rez build locally does NOT affect the rez being used by the render farm.
+
 # Common Commands
 ```
 rez build -ic
@@ -26,3 +32,18 @@ variants = [
 rez env houdini_pipeline houdini-20.5
 ```
 This will cause ocio-21 to be loaded. It also allows for you to use the hython command that is used in the houdini_pipeline package.
+
+# Troubleshooting
+When troubleshooting, consider two things. Restarting things and comparing things.
+Restart:
+- Scene
+- DCC (e.g. Houdini)
+- Computer
+  - For the ALA pipeline, restarting the computer restarts the server connection.
+Compare:
+- Logs
+- Env keys
+- Turret cache
+Use Meld to compare two different files.
+
+Use Alt + z to word wrap on VSCode to make long lines of code visible.
