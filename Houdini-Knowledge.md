@@ -46,5 +46,18 @@ This stream runs largely in parallel to manage the tracking and publishing of sc
 * **`alatractorscheduler1`**: A scheduler designed to dispatch heavy tasks (like simulations and renders) to a studio render farm running Pixar's **Tractor**.
 * **`run_everything` (Merge)**: The final collector node. Because PDG evaluates from the bottom up, dirtying and cooking this single node forces the entire graph—simulating, rendering, reviewing, and publishing—to execute sequentially and automatically.
 
+# ALA Houdini Reviewing & Rendering
+## alacontext1
+Where the variables for a specific context are stored to be used across the file.
+- This variables such as context, context_type, asset, shot, sequence, step, task, project, shotstart, shotend, framestart and frameend.
+- Some of these variables might be blank too (e.g. no asset when in a shot context.
+
+## lopnet1
+This is where the scene is set up.
+Turret reads in the scene from the context variables that were made
+
+## topnet1
+This is where things are rendered, denoised, ocio converted, made into video and published.
+
 # Terminology
-Dirtying - Clear any existing caches/frozen states (so the opposite)
+Dirtying - Clear any existing caches/frozen states (so the opposite of dirtying)
