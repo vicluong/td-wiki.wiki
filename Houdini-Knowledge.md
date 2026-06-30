@@ -54,7 +54,7 @@ Where the variables for a specific context are stored to be used across the file
 
 ## lopnet1
 This is where the scene is set up.
-Turret reads in the scene from the context variables that were made
+When given the context variables, turret reads in the usd files related to the context for later rendering.
 
 ## topnet1
 This is where things are rendered, denoised, ocio converted, made into video and published.
