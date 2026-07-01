@@ -7,6 +7,13 @@ Asset Type -> Asset -> Step -> Task
 
 E.g. prop -> propTest07 -> model -> model
 
+# Tractor Render Farm
+To run things locally, use the name of my computer as the service key. (E.g. ocelot for service key)
+In Houdini:
+- In alatractorscheduler node
+- In job parms tab
+- Change service key expression from Houdini to ocelot
+
 # maya_pipeline
 ALA Pipeline Example  
 https://tdvault.jonahnewton.com.au/Maya/MayaUSDOverrides/README/
