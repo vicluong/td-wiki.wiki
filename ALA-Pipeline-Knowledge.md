@@ -8,8 +8,10 @@ Asset Type -> Asset -> Step -> Task
 E.g. prop -> propTest07 -> model -> model
 
 # Tractor Render Farm
+## Running things locally
 To run things locally, use the name of my computer as the service key. (E.g. ocelot for service key)
-In Houdini:
+### Houdini
+TO render locally
 - In alatractorscheduler node
 - In job parms tab
 - Change service key expression from Houdini to ocelot
