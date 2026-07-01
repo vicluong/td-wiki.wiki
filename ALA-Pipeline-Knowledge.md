@@ -106,3 +106,34 @@ Templates Configuration Files are files that contain all the important filesyste
 >>> template_obj.apply_fields(fields)
 '/projects/bbb/shots/001_002/comp/pub/main_scene.v003.ma'
 ```
+
+<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/e38d264a-7a45-4112-9b26-c01b4c516508" />
+
+Toolkit therefore splits the field resolution into two distinct phases: some fields are populated by the context and some fields are populated by the business logic inside the app:
+- Context fields (Shot, Step, Asset, etc) are fields that we want to ensure are resolved outside of the app in such a way that the app’s logic will not have to have code that specifically handles concepts such as Shots and Assets.
+- Business logic fields that are directly associated with the particular business logic of the app. 
+ - In our example of a publish app, the business logic consists of the name and the version fields.
+This way, apps can be designed that are not tied to a particular filesystem layout. We believe this is an important aspect of building good pipeline tools.
+```
+# start with an empty fields dictionary
+fields = {}
+
+# first let the context populate all its fields
+fields.update( self.context.as_template_fields( publish_template_obj ) )
+# fields is now {'Shot': '001_002', 'Step': 'comp' }
+
+# now the app can add its business logic
+fields["name"] = "main_scene"
+fields["version"] = 234
+
+# and finally the app can produce the path it needs in
+# order to save out the file
+path = publish_template_obj.apply_fields(fields)
+```
+## Environments
+<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/849e0be6-0481-4fdc-a706-3f816bff5782" />
+
+A Toolkit project configuration contains a collection of environments. An environment is a configuration file that defines a collection of apps and engines and all their configuration parameters.
+When Toolkit starts up, it needs to decide which environment to initialize. This is done via a piece of Python code called a **hook**, where you can add your own business logic. The **context** object is passed into this piece of code and this is often what is used to determine which environment to use.
+- If you are working on character rigging and start up Maya, you probably want a different collection of apps than if you are doing lighting on a shot. Furthermore, the apps can be configured differently depending on how you want them to operate, so a review app for rigging may be generating a turntable, whereas the same review app is doing a playblast using the shot camera when an animator runs it.
+- This makes it possible to configure separate collections of apps for different parts of the pipeline. Furthermore, you can also update them independently and even have different supervisors managing them separately.
