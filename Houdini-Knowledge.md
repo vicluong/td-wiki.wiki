@@ -1,4 +1,13 @@
 # Karmaboy
+## alacontext1
+Where the variables for a specific context are stored to be used across the file.
+- This variables such as context, context_type, asset, shot, sequence, step, task, project, shotstart, shotend, framestart and frameend.
+- Some of these variables might be blank too (e.g. no asset when in a shot context.
+
+## lopnet1
+This is where the scene is set up.
+When given the context variables, turret reads in the usd files related to the context for later rendering.
+
 ## Topnet1
 This is where things are rendered, denoised, ocio converted, made into video and published.
 
@@ -18,19 +27,6 @@ Here is a breakdown of what each node in the graph does.
 ### Publish
 * **`partition_by_pass_per_context` (Partition by Attribute)**: Groups the render paths together so they can be published as cohesive image sequences rather than individual frames.
 * **`submit_for_review` (ALA SG Review)**: A ShotGrid integration node. It takes the processed frame sequence, likely compiles it into a movie file, and uploads it to ShotGrid as a new **Version** for dailies review.
-
-# ALA Houdini Reviewing & Rendering
-## alacontext1
-Where the variables for a specific context are stored to be used across the file.
-- This variables such as context, context_type, asset, shot, sequence, step, task, project, shotstart, shotend, framestart and frameend.
-- Some of these variables might be blank too (e.g. no asset when in a shot context.
-
-## lopnet1
-This is where the scene is set up.
-When given the context variables, turret reads in the usd files related to the context for later rendering.
-
-## topnet1
-This is where things are rendered, denoised, ocio converted, made into video and published.
 
 # Terminology
 Dirtying - Clear any existing caches/frozen states (so the opposite of dirtying)
