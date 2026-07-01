@@ -83,8 +83,11 @@ Toolkit helps create a consistent folder structure.
 ## Filesystem Templates
 The Toolkit Core contains a system for handling file paths. It is called the Templates System. Since Toolkit is filesystem based, apps will need to resolve file paths whenever they need to read or write data from disk. Apps are filesystem-structure agnostic, meaning that they don’t know how the filesystem is organized. The template system handles all this for them.
 Templates Configuration Files are files that contain all the important filesystem locations for a project. A Template looks something like this:
+
 ```maya_shot_publish: 'shots/{Shot}/{Step}/pub/{name}.v{version}.ma'```
+
 - It defines a path which contains certain dynamic fields. Each field can be configured with validation and typing.
+
 ```
 # get a template object from the API
 >>> template_obj = sgtk.templates["maya_shot_publish"]
