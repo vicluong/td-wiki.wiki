@@ -1,3 +1,13 @@
+# Karmaboy
+Here is a breakdown of what each node in the graph does.
+## Set Contexts
+* **`contextwedge1`**: This is a **Wedge** node. It creates multiple work items by iterating over a set of variables or attributes. In your case, it sets up the "contexts" (e.g., different shots, passes, assets, or lookdev variations) that drive the rest of the graph.
+* **`alafilter1`**: A Filter node used to isolate specific work items based on a condition (e.g., separating rendering tasks from publishing tasks, or filtering by a specific pass).
+
+## Render
+
+## Publish
+
 # ALA FX Template
 This is a **Houdini TOP (Task Operators / PDG)** graph designed to automate a pipeline workflow: wedging/context setup, rendering, generating review copies (with denoising and color conversion), and publishing various assets to **ShotGrid**.
 
