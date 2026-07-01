@@ -60,7 +60,7 @@ def registerCallbacks(reg):
 
 # Flow / ShotGrid / ShotGun
 https://developers.shotgridsoftware.com/e95205a8/?title=An+Overview+of+Toolkit  
-ShotGrid Toolkit (SGTK)
+## ShotGrid Toolkit (SGTK)
 - Toolkit is a Pipeline Toolkit based on the ShotGrid platform - it makes it easier to write and install tools for a studio.
 - Toolkit is filesystem based - it helps you organize where things are stored on disk so that what you have on disk is nicely structured.
 - Toolkit is an assistant - it does not try to take over or abstract the data in your pipeline, but rather is there to provide artists with compelling tools to make finding information easier and avoid making mistakes.
@@ -80,4 +80,26 @@ Toolkit helps create a consistent folder structure.
 - It also relates to what we call the context or sometimes the current work area. The context object is part of the Toolkit Core and tracks the current thing that is being worked on. It is a central mechanism when Toolkit resolves filesystem paths.
 - The context can be created either from a ShotGrid object, such as a Task, Asset or Shot, or from a path on disk. 
 - When apps are running, they can always access the context, and this makes it easy to construct apps that have no knowledge of the filesystem naming conventions or whether the app is used in an Asset or Shot pipeline. This is all handled by the Toolkit Core API and the context.
+## Filesystem Templates
+The Toolkit Core contains a system for handling file paths. It is called the Templates System. Since Toolkit is filesystem based, apps will need to resolve file paths whenever they need to read or write data from disk. Apps are filesystem-structure agnostic, meaning that they don’t know how the filesystem is organized. The template system handles all this for them.
+Templates Configuration Files are files that contain all the important filesystem locations for a project. A Template looks something like this:
+```maya_shot_publish: 'shots/{Shot}/{Step}/pub/{name}.v{version}.ma'```
+- It defines a path which contains certain dynamic fields. Each field can be configured with validation and typing.
+```
+# get a template object from the API
+>>> template_obj = sgtk.templates["maya_shot_publish"]
+<SGTK Template maya_asset_project: shots/{Shot}/{Step}/pub/{name}.v{version}.ma>
 
+# we can use the template object to turn a path into a set of fields...
+>>> path = '/projects/bbb/shots/001_002/comp/pub/main_scene.v003.ma'
+>>> fields = template_obj.get_fields(path)
+
+{'Shot': '001_002',
+ 'Step': 'comp',
+ 'name': 'main_scene',
+ 'version': 3}
+
+# alternatively, we can take a fields dictionary and make a path
+>>> template_obj.apply_fields(fields)
+'/projects/bbb/shots/001_002/comp/pub/main_scene.v003.ma'
+```
