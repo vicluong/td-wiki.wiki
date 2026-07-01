@@ -11,7 +11,7 @@ E.g. prop -> propTest07 -> model -> model
 ## Running things locally
 To run things locally, use the name of my computer as the service key. (E.g. ocelot for service key)
 ### Houdini
-TO render locally
+To render locally:
 - In alatractorscheduler node
 - In job parms tab
 - Change service key expression from Houdini to ocelot
