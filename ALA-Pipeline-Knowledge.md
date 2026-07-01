@@ -66,13 +66,18 @@ ShotGrid Toolkit (SGTK)
 - Toolkit is an assistant - it does not try to take over or abstract the data in your pipeline, but rather is there to provide artists with compelling tools to make finding information easier and avoid making mistakes.
 - Toolkit is helping you to share work by storing all of its publishes in ShotGrid. Toolkit makes it easy to share updates and work that is going on across a production.
 ## Evolution
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/98a0271c-8055-4525-966c-8b4dd3638cfc" />  
+<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/98a0271c-8055-4525-966c-8b4dd3638cfc" /> 
+ 
 When you set up a new project, you use a template configuration. This is a predefined config containing engines and apps, filesystem configuration, and other settings. Toolkit can build upon existing project configurations so that it is refined with each new project.
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/f30533ff-770d-4446-8550-b11376d6cf6d" />  
+
+<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/f30533ff-770d-4446-8550-b11376d6cf6d" /> 
+ 
 Toolkit helps create a consistent folder structure.
+
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/b7c27ceb-8831-4acd-9c36-1e7fbc71fe3a" />
 
 - Once the filesystem structure has been created, Toolkit knows the relationship between a folder on disk and the ShotGrid object that the folder came from. This is important, because it allows Toolkit to easily associate an object in ShotGrid with a folder or disk, or file, when publishing, loading or resolving paths. 
 - It also relates to what we call the context or sometimes the current work area. The context object is part of the Toolkit Core and tracks the current thing that is being worked on. It is a central mechanism when Toolkit resolves filesystem paths.
-- The context can be created either from a ShotGrid object, such as a Task, Asset or Shot, or from a path on disk. When apps are running, they can always access the context, and this makes it easy to construct apps that have no knowledge of the filesystem naming conventions or whether the app is used in an Asset or Shot pipeline. This is all handled by the Toolkit Core API and the context.
+- The context can be created either from a ShotGrid object, such as a Task, Asset or Shot, or from a path on disk. 
+- When apps are running, they can always access the context, and this makes it easy to construct apps that have no knowledge of the filesystem naming conventions or whether the app is used in an Asset or Shot pipeline. This is all handled by the Toolkit Core API and the context.
 
