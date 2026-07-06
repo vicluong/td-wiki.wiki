@@ -33,6 +33,14 @@ rez env houdini_pipeline houdini-20.5
 ```
 This will cause ocio-21 to be loaded. It also allows for you to use the hython command that is used in the houdini_pipeline package.
 
+```
+rez release
+```
+Releases the package in the working directory. Ensure I'm in main and have bumped the version.
+```
+rez pkg-ignore [package_name-1.2.3]
+```
+This will cause the package to be ignored. For when there is a bad package that needs reverting back to an older version. E.g. rez ignore maya_pipeline-1.36.1
 # Troubleshooting
 When troubleshooting, consider two things. Restarting things and comparing things.
 
