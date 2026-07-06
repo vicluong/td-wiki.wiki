@@ -36,7 +36,7 @@ This will cause ocio-21 to be loaded. It also allows for you to use the hython c
 ```
 rez release
 ```
-Releases the package in the working directory. Ensure I'm in main and have bumped the version.
+Releases the package in the working directory. Ensure I'm in main and have bumped the version. Tell IT to reboot the render farm when any package is released that affects the farm.
 ```
 rez pkg-ignore [package_name-1.2.3]
 ```
