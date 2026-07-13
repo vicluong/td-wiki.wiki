@@ -1,3 +1,9 @@
+# Pixie Dust
+## LOP network
+- (Light Operator Network)
+- A top-level container used in Houdini to house nodes that generate, organize, and edit USD (Universal Scene Description) scenes for layout, lighting, and rendering
+- Differs to a LOP import node that imports USD data into the SOP context
+
 # Karmaboy
 ## alacontext1
 Where the variables for a specific context are stored to be used across the file.
