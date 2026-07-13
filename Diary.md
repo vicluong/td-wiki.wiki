@@ -13,3 +13,4 @@
 - Worked on the Friday in the first half
 - Mike Seymour talk - AI use in industry
 - Assigned to the Mari to Houdini issue by Rowan
+  - Researching how Mari to Katana works and what systems I can use and adapt to Houdini
