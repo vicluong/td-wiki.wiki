@@ -8,6 +8,7 @@
   - Asked for Andrew's help
   - Tasks were created and moved too quickly, causing duplicates
   - Required renaming one of the tasks on ShotGrid
+
 13/07/26:
 - Worked on the Friday in the first half
 - Mike Seymour talk - AI use in industry
