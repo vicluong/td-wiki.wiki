@@ -4,6 +4,9 @@
 - A top-level container used in Houdini to house nodes that generate, organize, and edit USD (Universal Scene Description) scenes for layout, lighting, and rendering
 - Differs to a LOP import node that imports USD data into the SOP context
 
+## Unpacking
+- Ensure when unpacking usd, fbx, alembics or others file to check if it worked by checking the primitives/polygon count has changed.
+
 # Karmaboy
 ## alacontext1
 Where the variables for a specific context are stored to be used across the file.
