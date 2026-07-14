@@ -1,3 +1,11 @@
+# Tank & Turret
+## Tank
+
+
+## Turret
+- In-house asset resolving plugins and libraries. Allows us to use tank URIs to resolve assets on pipe.
+
+
 # Organisation
 Sequence -> Shot -> Step -> Task
 
