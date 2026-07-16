@@ -36,9 +36,12 @@
 - Rowan philosophy/attitude talk in first half
 - Karmaboy issues in last half hour
   - Issue 1: Service key houdini_mq needed to be added to the task to spin off/designate it as a houdini task
-  - houdini_mq = houdini message queue
+    - Service keys provide metadata - for licensing purposes (if there are a limited amount of licenses for a software, limit the uses of the software) or for port issues
+      - The port issues are due to the "head" node spinning up the server and ensuring that only one port is reserved for that node - make sure two can't spawn
+    - houdini_mq = houdini message queue
   - Issue 2: karmaboy/katanaboy not included in title of task/job
   - Issue 3: Noted that karmaboy jobs run indefinitely if there is an error when a work item fails
+    - Houdini works differently to all the other tasks. Rather than communicating to each separate task to perform an action, like killing off, the server talks to the "head" node of the topnet that then communicates to the work items it is in charge of
 
 16/07/26:
 - First 15 minutes spent adding service key and changing job title to make karmaboy/katanaboy clearer
