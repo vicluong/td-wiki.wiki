@@ -44,4 +44,4 @@
     - Houdini works differently to all the other tasks. Rather than communicating to each separate task to perform an action, like killing off, the server talks to the "head" node of the topnet that then communicates to the work items it is in charge of
 
 16/07/26:
-- First 15 minutes spent adding service key and changing job title to make karmaboy/katanaboy clearer
+- Some of first half spent adding service key and changing job title to make karmaboy/katanaboy clearer and checking indefinite job run conditions
