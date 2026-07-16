@@ -45,3 +45,11 @@
 
 16/07/26:
 - Some of first half spent adding service key and changing job title to make karmaboy/katanaboy clearer and checking indefinite job run conditions
+- Explored infinite stall issue by checking the houdini_pipeline tractor code
+  - Seemed to be using the command tq.kill() when it doesn't exist
+  - Getting a key issue instead where a task doesn't exist
+  - After fixing issue with dictionary / key, scheduler still keeps tracking tasks if 0 tracked tasks
+    - Need to find a way to stop the service fully and not just interrupt the main task
+- Added confirmation box for when publishing a playblast to check if they want to override the old one if a file already exists
+  - For next day, check condition if playblast is made first and then a new one is published afterwards
+    - It shouldn't cause a popup - I would need to check if the reviewable exists on ShotGrid rather than the file itself
