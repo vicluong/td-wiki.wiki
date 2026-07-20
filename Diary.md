@@ -53,3 +53,13 @@
 - Added confirmation box for when publishing a playblast to check if they want to override the old one if a file already exists
   - For next day, check condition if playblast is made first and then a new one is published afterwards
     - It shouldn't cause a popup - I would need to check if the reviewable exists on ShotGrid rather than the file itself
+
+20/07/26:
+- Fixed checking reviewable for playblast and also fixed bug that publishes playblast even if unchecked in first hour and a half
+- Continued work on infinite stall for the rest of the first half of the day and some of the second half of the day
+  - Managed to stop cook on 0 tracked tasks after a timeout period BUT it turns out there are times when there are tasks that are kept alive but not tracked
+  - How do I track these keepalive tasks?
+  - Told to hold off until Anthony returns
+- Continued work on MaterialX & USDPreview surfaces together for the rest of the second half of the day
+- Taught how to install a new version of Nuke by Andrew
+  - Safe way: Bring it in as a local package and change the version number and change config to show the new icon. Also update dependencies 
