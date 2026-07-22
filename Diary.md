@@ -70,9 +70,15 @@
 - Learnt a bit more about updating an app package from Andrew / released Nuke 16.1.3
 
 22/07/26:
-- Continued and finished work on creating MaterialX & USDPreview surfaces together for most of the day
+- Continued and finished work on creating MaterialX & USDPreview surfaces together for the first half of the day
   - HDA wasn't able to duplicate a node in during locked mode so I created a materiallibrary that is editable inside and copied the materials into it when the input changes
-- Trying to fix issue where setPieces cause publishing issues when in the animation step/task
+- Trying to fix issue where setPieces cause publishing issues when in the animation step/task (and completed)
   - Animation step/task accepts anim caches and setPieces (for set dressing, whatever that is) as publishable items
   - Issue is that the usd publish expects variants, which the animation version of the setPiece does not have
   - Is publishing setPieces even necessary? Has it been done before in the past?
+  - Issue solved through two directions: first by moving setPiece to proper set and second by not showing set pieces when publishing animation
+- Issue when bringing in usd objects in a fog scene from Mason (and sort of completed)
+  - Worked by creating the scene from fresh
+- Issue that Houdini crashes on specific interactions:
+  - Like interacting with tools or opening a new file through ShotGrid
+  - Linked to Qt6 - it crashes when importing Pyside6 or Qt6 EVEN if there is a try except block
