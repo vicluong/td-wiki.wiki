@@ -60,6 +60,19 @@
   - Managed to stop cook on 0 tracked tasks after a timeout period BUT it turns out there are times when there are tasks that are kept alive but not tracked
   - How do I track these keepalive tasks?
   - Told to hold off until Anthony returns
-- Continued work on MaterialX & USDPreview surfaces together for the rest of the second half of the day
+- Continued work on creating MaterialX & USDPreview surfaces together for the rest of the second half of the day
 - Taught how to install a new version of Nuke by Andrew
   - Safe way: Bring it in as a local package and change the version number and change config to show the new icon. Also update dependencies 
+
+21/07/26:
+- Continued work on creating MaterialX & USDPreview surfaces together for most of the day
+  - Was able to set up a HDA that duplicates the material library into the hda that then removes the materialx links
+- Learnt a bit more about updating an app package from Andrew / released Nuke 16.1.3
+
+22/07/26:
+- Continued and finished work on creating MaterialX & USDPreview surfaces together for most of the day
+  - HDA wasn't able to duplicate a node in during locked mode so I created a materiallibrary that is editable inside and copied the materials into it when the input changes
+- Trying to fix issue where setPieces cause publishing issues when in the animation step/task
+  - Animation step/task accepts anim caches and setPieces (for set dressing, whatever that is) as publishable items
+  - Issue is that the usd publish expects variants, which the animation version of the setPiece does not have
+  - Is publishing setPieces even necessary? Has it been done before in the past?
