@@ -82,3 +82,14 @@
 - Issue that Houdini crashes on specific interactions:
   - Like interacting with tools or opening a new file through ShotGrid
   - Linked to Qt6 - it crashes when importing Pyside6 or Qt6 EVEN if there is a try except block
+
+23/07/26:
+- Stopped progress on creating MaterialX & USDPreview surfaces together
+  - Found that the preview surfaces dont share images so all textures don't work for preview
+  - Talked with leads and decided to just exclude MaterialX from rendering in viewport through environment variable MAYAUSD_VP2_USE_ONLY_PREVIEWSURFACE
+- Quick check in on the Houdini crashes for Houdini 21
+  - Qt related
+- Issue where setPiece wasn't showing up in set
+  - Told by Alex to hold off on that
+- Continued work on Mari to Houdini
+  - After talking with Rowan, shift after from using turret and USD to just importing and exporting textures to and from Mari and Houdini
