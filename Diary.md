@@ -93,3 +93,12 @@
   - Told by Alex to hold off on that
 - Continued work on Mari to Houdini
   - After talking with Rowan, shift after from using turret and USD to just importing and exporting textures to and from Mari and Houdini
+
+29/07/26:
+- Continued work on Part 2 (File to Houdini) of Mari to Houdini pipeline
+
+30/07/26:
+- Shelf button added to change resolution settings to 2K 2.39:1
+- Changed gate mask to be on by default when setting alexa/cinematic settings
+- Nearly completed work on Part 2 (File to Houdini) of Mari to Houdini pipeline
+  - UDIMs and variants are able to be detected
