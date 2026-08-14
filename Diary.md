@@ -94,6 +94,12 @@
 - Continued work on Mari to Houdini
   - After talking with Rowan, shift after from using turret and USD to just importing and exporting textures to and from Mari and Houdini
 
+27/07/26:
+- Absent
+
+28/07/26:
+- Absent
+
 29/07/26:
 - Continued work on Part 2 (File to Houdini) of Mari to Houdini pipeline
 
