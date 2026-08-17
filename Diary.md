@@ -108,3 +108,12 @@
 - Changed gate mask to be on by default when setting alexa/cinematic settings
 - Nearly completed work on Part 2 (File to Houdini) of Mari to Houdini pipeline
   - UDIMs and variants are able to be detected
+
+17/08/26:
+- Term catchup in the first quarter
+- Continued work on Mari to File from the second quarter onwards:
+  - Decided on creating a button that opens the export manager with the correct options
+  - Having trouble on how to change the root path of the export of the export manager
+- Raw renders issue in the last quarter:
+  - Denoised renders from lighting don't retain information like raw renders do - there needs to be a way to pass in both
+  - Solution was to create an additional pass for each pass that is for the raw with the suffix _raw
