@@ -109,6 +109,8 @@
 - Nearly completed work on Part 2 (File to Houdini) of Mari to Houdini pipeline
   - UDIMs and variants are able to be detected
 
+Studio 3:
+
 17/08/26:
 - Term catchup in the first quarter
 - Continued work on Mari to File from the second quarter onwards:
@@ -125,4 +127,4 @@
   - Mostly completed - needs some error checking and pop-ups
 
 19/08/26:
-- 
+- t
