@@ -117,3 +117,12 @@
 - Raw renders issue in the last quarter:
   - Denoised renders from lighting don't retain information like raw renders do - there needs to be a way to pass in both
   - Solution was to create an additional pass for each pass that is for the raw with the suffix _raw
+
+18/08/26:
+- Continued work on Mari to Houdini all day:
+  - Used the inbuilt ExportWidget to show and edit for Mari to File
+  - Added more options for the File to Houdini side to make things easier for surfacers
+  - Mostly completed - needs some error checking and pop-ups
+
+19/08/26:
+- 
