@@ -1,4 +1,4 @@
-# Studio 2:
+# Studio 2
 
 09/07/26:
 - Karmaboy - Raph's changes
@@ -111,7 +111,7 @@
 - Nearly completed work on Part 2 (File to Houdini) of Mari to Houdini pipeline
   - UDIMs and variants are able to be detected
 
-# Studio 3:
+# Studio 3
 
 17/08/26:
 - Term catchup in the first quarter
