@@ -129,4 +129,6 @@
   - Mostly completed - needs some error checking and pop-ups
 
 19/08/26:
-- t
+- Refined the Mari to Houdini pipeline and created the wiki page
+  - Awaiting dry run to put it on pipe
+- Added the ALA Modelling Template HDA to template directory
