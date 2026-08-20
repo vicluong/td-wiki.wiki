@@ -132,3 +132,10 @@
 - Refined the Mari to Houdini pipeline and created the wiki page
   - Awaiting dry run to put it on pipe
 - Added the ALA Modelling Template HDA to template directory
+
+20/08/26:
+- Moved desks to where Production was
+- ALA Modelling Template needs TD help. Issue include:
+  - Implementing relative pathing for copnet
+  - Fixing topnet
+- Dry run for Mari to Houdini pipeline successful
