@@ -147,4 +147,10 @@
 - Absent
 
 26/08/26:
-- 
+- Arrived in the second quarter / catching up on things in the second quarter
+- Fixing naming issues with the Texture Importer HDA - Mari to Houdini pipeline
+  - It includes my UID that I want to remove
+  - Can't edit the HDA directly in text edit (but perhaps I could if I unpacked it)
+- Fixing modelling template
+  - ROPs won't properly create the exrs
+  - Locally it works but on tractor it doesn't
