@@ -139,3 +139,12 @@
   - Implementing relative pathing for copnet
   - Fixing topnet
 - Dry run for Mari to Houdini pipeline successful
+
+24/08/26:
+- Absent
+
+25/08/26:
+- Absent
+
+26/08/26:
+- 
