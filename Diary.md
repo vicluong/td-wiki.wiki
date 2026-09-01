@@ -164,5 +164,5 @@
 01/09/26:
 - Finished working on the modelling template in the first half
   - Forced use of GPU when rendering in order to utilise the new copnet
-- Starting working currently for the whole day on using the Geometry Clip Sequence node
+- Started and finished working on integrating the Geometry Clip Sequence node into the fx template from start of day till end of third quarter
   - Allows for splitting animation/sims into smaller usd files
