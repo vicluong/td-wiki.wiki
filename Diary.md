@@ -154,3 +154,15 @@
 - Fixing modelling template
   - ROPs won't properly create the exrs
   - Locally it works but on tractor it doesn't
+
+27/08/26:
+- Continued working on fixing the modelling template
+
+31/08/26:
+- Continued working on fixing the modelling template
+
+01/09/26:
+- Finished working on the modelling template in the first half
+  - Forced use of GPU when rendering in order to utilise the new copnet
+- Starting working currently for the whole day on using the Geometry Clip Sequence node
+  - Allows for splitting animation/sims into smaller usd files
