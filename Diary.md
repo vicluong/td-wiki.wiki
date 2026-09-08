@@ -175,4 +175,8 @@
 - Worked on publishing the geometry clip sequences for whole day
 
 07/09/26:
-- 
+- Able to run a job that renders modelling template as a karmaboy
+  - Error when creating contact sheets as a karmaboy
+- Help modellers with learning the modelling template and adjusted settings for modelling template
+- Pivoted to creating the auto lighting diagnostic - Houdini to Nuke
+  - Plan: Custom Houdini that runs a houdini_pipeline script that runs a Tractor job that runs the nuke_pipeline that runs the lighting_diagnostic script and review tractor job
