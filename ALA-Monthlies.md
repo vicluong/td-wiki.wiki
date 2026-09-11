@@ -199,6 +199,9 @@ For things that could be done sooner if I make good progress
 - usdview
   - 25.02.0
   - int_packages
+- usd
+  - 25.02.0
+  - int_packages
 
 ### Needed:
 - t
@@ -214,25 +217,38 @@ Houdini:
 - Currently works
 
 Situations:
-- Prop uses mltx image directly connected to mltx standard surface
+- Prop uses mltx image directly connected to mltx standard surface (Simple)
   - USDView (direct)
     - Works in Renderman
     - Doesn't work in GL/Storm
   - USDView (Flow)
     - Works in Renderman
     - Doesn't work in GL/Storm
-  - Does show in Maya
+  - Maya
+    - USD Preview and MaterialX work in VP2
   - Houdini
     - Works: Houdini VK, Karma CPU
     - Doesn't work: Storm 
     - Change occurred: Karma XPU, Renderman (All)
 
-- Prop uses mltx image directly connected to mltx openpbr surface
+- Prop uses mltx image directly connected to mltx openpbr surface (Simple)
   - USDView (direct)
     - Doesn't show in either renderers
   - USDView (Flow)
     - Doesn't show in either renderers
-  - Slight change (it's been noticed) but not the right colour
+  - Maya
+    - USD Preview and MaterialX don't work in VP2
+  - Houdini (Requires 21.0 for OpenPBR)
+    - Works: Houdini VK, Karma CPU
+    - Doesn't work: Karma XPU, Storm
+    - Unavailable: Renderman (All)
+
+- spFogGround02_Mat
+  - Maya
+    - MaterialX don't work in VP2
+
+- "MAYAUSD_VP2_USE_ONLY_PREVIEWSURFACE"
+  - It does work
 
 What this means:
-- USDView isn't updated to show MaterialX
+- USDView can't render MaterialX in GL/Storm renderer
