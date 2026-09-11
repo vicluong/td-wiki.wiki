@@ -188,3 +188,35 @@ For things that could be done sooner if I make good progress
 - Implement drag and drop for files in the standalone app?
   - Should I apply restrictions so that file types like .mb can only be uploaded in the DCC only?
 
+# Monthly 5
+## Learning how to update packages and dependencies using rez
+### Current:
+- maya_usd
+- materialx
+- mayaUsdPlugin
+  - Plug-In version: 0.30.0
+  - API version: 20250300
+- usdview
+  - 25.02.0
+  - int_packages
+
+### Needed:
+- t
+
+### Interactions:
+Maya: 
+- Maya 2025: maya_usd v{}
+
+USDView:
+- t
+
+Houdini:
+- Currently works
+
+Situations:
+- Prop uses mltx image directly connected to mltx standard surface
+  - Doesn't show in USDView (direct)
+  - Does show in Maya
+- Prop uses mltx image directly connected to mltx openpbr surface
+  - Doesn't show in USDView (direct)
+  - Slight change (it's been noticed) but not the right colour
