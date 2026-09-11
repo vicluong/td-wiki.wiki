@@ -216,7 +216,17 @@ Houdini:
 Situations:
 - Prop uses mltx image directly connected to mltx standard surface
   - Doesn't show in USDView (direct)
+  - Doesn't show in USDView (Flow)
   - Does show in Maya
+  - Houdini
+    - Works: Houdini VK, Karma CPU
+    - Doesn't work: Storm 
+    - Change occurred: Karma XPU, Renderman (All)
+
 - Prop uses mltx image directly connected to mltx openpbr surface
   - Doesn't show in USDView (direct)
+  - Doesn't show in USDView (Flow)
   - Slight change (it's been noticed) but not the right colour
+
+What this means:
+- USDView isn't updated to show MaterialX
