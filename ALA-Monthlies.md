@@ -215,8 +215,12 @@ Houdini:
 
 Situations:
 - Prop uses mltx image directly connected to mltx standard surface
-  - Doesn't show in USDView (direct)
-  - Doesn't show in USDView (Flow)
+  - USDView (direct)
+    - Works in Renderman
+    - Doesn't work in GL/Storm
+  - USDView (Flow)
+    - Works in Renderman
+    - Doesn't work in GL/Storm
   - Does show in Maya
   - Houdini
     - Works: Houdini VK, Karma CPU
@@ -224,8 +228,10 @@ Situations:
     - Change occurred: Karma XPU, Renderman (All)
 
 - Prop uses mltx image directly connected to mltx openpbr surface
-  - Doesn't show in USDView (direct)
-  - Doesn't show in USDView (Flow)
+  - USDView (direct)
+    - Doesn't show in either renderers
+  - USDView (Flow)
+    - Doesn't show in either renderers
   - Slight change (it's been noticed) but not the right colour
 
 What this means:
