@@ -252,3 +252,8 @@ Situations:
 
 What this means:
 - USDView can't render MaterialX in GL/Storm renderer
+
+What next:
+- Check if complicated textures (like spFogGround02_Mat) work with USDPreviewSurface
+  - Find which one to use out of propTest01, propTest04 or propTest07
+- Update MaterialX to make either Maya or USDView (preferred) work to show MaterialX
