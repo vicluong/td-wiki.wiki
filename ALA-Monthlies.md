@@ -257,3 +257,38 @@ What next:
 - Check if complicated textures (like spFogGround02_Mat) work with USDPreviewSurface
   - Find which one to use out of propTest01, propTest04 or propTest07
 - Update MaterialX to make either Maya or USDView (preferred) work to show MaterialX
+
+## USDView Error
+This is a RenderMan/USD material rendering failure, and the root cause is actually pretty clearly buried in the noise: it's a broken MaterialX installation, not a problem with your shading network itself.
+
+The real error
+
+Look for this line, repeated twice near the very end:
+
+D02001 TgPathDLOpen: Bad DSO found: .../materialx/1.38.8.3/.../libraries/stdlib/stdlib_defs.mtlx (...: invalid ELF header)
+
+and
+
+S10012 Could not load bxdf plugin ".../libraries/bxdf/standard_surface.mtlx"
+S10012 Could not load bxdf plugin ".../libraries/stdlib/stdlib_defs.mtlx"
+
+"Invalid ELF header" means RenderMan is trying to load stdlib_defs.mtlx and standard_surface.mtlx as if they were compiled shared-object plugins (.so files), but they're actually plain MaterialX XML definition files. ELF is the binary format Linux uses for executables/shared libraries — an XML file obviously isn't one, hence "invalid ELF header." RenderMan's plugin loader (TgPathDLOpen) is being pointed at the wrong file type/location for these core MaterialX definitions.
+
+Why everything else looks broken
+
+Once RenderMan can't load the base .mtlx definitions (ND_mix_color3, ND_screen_float, standard_surface, etc.), every single node in your spFogGround02_Mat network that references those node definitions fails to validate. That's why you get hundreds of cascading:
+
+Node interface error: Input 'X' doesn't match declaration
+Invalid or mismatched reference parameter
+Unknown or mismatched input parameter
+
+These aren't hundreds of separate bugs in your shader graph — they're all downstream symptoms of the two .mtlx definition libraries failing to load. Same with Unable to create Osl Shader and Could not find an input named 'texcoord' — once the interface declarations are missing, RenderMan can't correctly map connections, so it also drops texcoord wiring on nodes like BaseColor_4 and cloud_02.
+
+Finally, Failed to compile shader for prim /spFogGround02/geo/spFogGround01_Model is the terminal failure — the whole material fails to compile as a consequence of the above.
+
+What to check
+Your RMAN_MATERIALX_PATH / plugin search path — it's currently pointing RenderMan's plugin loader at /mnt/ala/software/int_packages/materialx/1.38.8.3/.../libraries/..., which holds the standard MaterialX XML shader-definition files, not compiled RenderMan plugins.
+Compare against a known-good RenderMan 26.3 setup — RenderMan ships its own bundled MaterialX libraries under /opt/pixar/RenderManProServer-26.3/lib/...; typically you don't need to (and shouldn't) redirect it to a separate MaterialX install for the base stdlib/bxdf definitions.
+It looks like an environment/rez package (int_packages/materialx/1.38.8.3) is injecting a path that shadows or conflicts with RenderMan's built-in MaterialX resources — worth checking with whoever manages that studio rez package.
+
+Do you have access to the environment/rez config for this show, or is this coming from a shared farm setup you can't easily change?
