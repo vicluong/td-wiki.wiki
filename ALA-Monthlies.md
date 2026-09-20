@@ -291,4 +291,12 @@ Your RMAN_MATERIALX_PATH / plugin search path — it's currently pointing Render
 Compare against a known-good RenderMan 26.3 setup — RenderMan ships its own bundled MaterialX libraries under /opt/pixar/RenderManProServer-26.3/lib/...; typically you don't need to (and shouldn't) redirect it to a separate MaterialX install for the base stdlib/bxdf definitions.
 It looks like an environment/rez package (int_packages/materialx/1.38.8.3) is injecting a path that shadows or conflicts with RenderMan's built-in MaterialX resources — worth checking with whoever manages that studio rez package.
 
-Do you have access to the environment/rez config for this show, or is this coming from a shared farm setup you can't easily change?
+
+## rez-env usd-<version> renderman-26.3 -- env | egrep -i 'MATERIALX|MTLX'
+The trailing -- tells rez "everything after this is the command to run inside that resolved environment," rather than more package requests.
+
+env
+Inside that resolved environment, env is run — it's a standard Unix command that prints every environment variable currently set, one per line, in NAME=value format. This dumps the entire environment as rez has configured it for this specific combination of packages.
+
+| egrep -i 'MATERIALX|MTLX'
+The output of env is piped into egrep, which filters lines using a regex pattern. -i makes it case-insensitive. The pattern 'MATERIALX|MTLX' means "match any line containing either the substring MATERIALX or MTLX," so this filters the huge env output down to just the handful of lines relevant to MaterialX.
