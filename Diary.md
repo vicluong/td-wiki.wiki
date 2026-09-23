@@ -182,10 +182,11 @@
   - Plan: Custom Houdini that runs a houdini_pipeline script that runs a Tractor job that runs the nuke_pipeline that runs the lighting_diagnostic script and review tractor job
 
 08/09/26:
-- Working on auto lighting diagnostic for whole day
+- Working on auto lighting diagnostic for first half of the day
+- Absent due to family medical emergency
 
 09/09/26:
-- Working on auto lighting diagnostic for whole day
+- Absent due to caring for family member
 
 10/09/26:
 - Working on auto lighting diagnostic for whole day
@@ -194,7 +195,7 @@
 - Working on auto lighting diagnostic for whole day
 
 15/09/26:
-- Working on auto lighting diagnostic for whole day
+- Absent due to sickness
 
 16/09/26:
 - Working on auto lighting diagnostic for whole day
