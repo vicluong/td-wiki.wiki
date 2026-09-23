@@ -180,3 +180,40 @@
 - Help modellers with learning the modelling template and adjusted settings for modelling template
 - Pivoted to creating the auto lighting diagnostic - Houdini to Nuke
   - Plan: Custom Houdini that runs a houdini_pipeline script that runs a Tractor job that runs the nuke_pipeline that runs the lighting_diagnostic script and review tractor job
+
+08/09/26:
+- Working on auto lighting diagnostic for whole day
+
+09/09/26:
+- Working on auto lighting diagnostic for whole day
+
+10/09/26:
+- Working on auto lighting diagnostic for whole day
+
+14/09/26:
+- Working on auto lighting diagnostic for whole day
+
+15/09/26:
+- Working on auto lighting diagnostic for whole day
+
+16/09/26:
+- Working on auto lighting diagnostic for whole day
+
+17/09/26:
+- Finished auto lighting diagnostic
+
+21/09/26:
+- Working on karmaboy for modelling for whole day
+
+22/09/26:
+- Working on lighting template troubleshooting for whole day
+- Working on karmaboy for modelling for whole day
+
+23/09/26:
+- ILM FX speakers in first quarter
+- Working on lighting template troubleshooting for whole day
+  - Issues have arisen given that one shot/file can include multiple contexts and shots
+- Working on karmaboy for modelling for whole day
+
+24/09/26:
+- Working on lighting template troubleshooting for whole day
