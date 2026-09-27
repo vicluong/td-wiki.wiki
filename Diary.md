@@ -217,4 +217,7 @@
 - Working on karmaboy for modelling for whole day
 
 24/09/26:
-- Working on lighting template troubleshooting for whole day
+- Worked on and completed lighting template troubleshooting for whole day
+
+28/09/26:
+- Working on karmaboy for modelling for ???
