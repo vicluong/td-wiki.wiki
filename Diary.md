@@ -220,4 +220,29 @@
 - Worked on and completed lighting template troubleshooting for whole day
 
 28/09/26:
-- Working on karmaboy for modelling for ???
+- Working on karmaboy for modelling for whole day
+
+29/09/26:
+- Karmaboy for modelling merged into master
+- Working on direct farm submission for lighting in Houdini for whole day
+
+30/09/26:
+- Working on direct farm submission for lighting in Houdini for whole day
+
+01/10/26:
+- Working on direct farm submission for lighting in Houdini for whole day
+
+05/10/26:
+- Public holiday
+
+06/10/26:
+- Working on direct farm submission for lighting in Houdini for whole day
+
+07/10/26:
+- Working on direct farm submission for lighting in Houdini for whole day
+- Fixed an issue (that I overlooked) where there was no standardised version for all the passes
+  - This was fixed by publishing a hip file that serves as the standardised version to be passed to all the other passes
+  - Required some cooperation with the lighters so that they pushed their version number ahead of the highest pass version number to avoid conflicting versions
+
+08/10/26:
+- ???
