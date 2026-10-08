@@ -230,6 +230,8 @@
 - Working on direct farm submission for lighting in Houdini for whole day
 
 01/10/26:
+- Had a talk from Senior 3D Lead & TD (Corin Sadlier) from Buck Studios in first quarter
+  - Mentioned they were looking for junior TDs
 - Working on direct farm submission for lighting in Houdini for whole day
 
 05/10/26:
@@ -245,4 +247,6 @@
   - Required some cooperation with the lighters so that they pushed their version number ahead of the highest pass version number to avoid conflicting versions
 
 08/10/26:
-- ???
+- Had a talk from Jamie Sutanto (Houdini TD from Netflix Animation Studios) in middle of first half
+  - They also come to our desks to personally chat with us
+- Working on direct farm submission for lighting in Houdini for whole day
