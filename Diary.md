@@ -250,3 +250,31 @@
 - Had a talk from Jamie Sutanto (Houdini TD from Netflix Animation Studios) in middle of first half
   - They also come to our desks to personally chat with us
 - Working on direct farm submission for lighting in Houdini for whole day
+
+12/10/26:
+- Worked on fixing the modelling template for karmaboy
+  - Change the ROP nodes I generated to the ones specified already in the modelling template
+- Worked on the USD Rollout
+  - When necessary, propogate a publish from rigging to all selected and relevant shots and publish them in anim
+- Worked on the Slack bot for mentioning errors on the farm
+  - This bypasses missing errors in order to get jobs to finish by adding a Slack message when they error but are bypassed anyway
+
+13/10/26:
+- Worked on the Slack bot for mentioning errors on the farm
+  - Discussed with Anthony, Rowan and Andrew (at separate times)
+  - Original way provides no ability for replies or edits
+    - New way that requires API was suggested to Andrew and tentatively accepted if I could provide a mockup and research done
+- Worked on the USD Rollout
+  - Completed UI and versioning up before handing to Yvonne on the 14th
+- Working on direct farm submission for lighting in Houdini
+  - Worked on generating dynamic checkboxes for different passes in each shot
+- Assigned work on a new task: utilising a draft variable in ShotGrid to delete future shots
+  - To be used at the tail-end of the direct farm submission
+  - Discussed with Anthony, Rowan and Andrew (at the same time)
+  - My opinion was sought and considered
+
+14/10/26:
+- Working on direct farm submission for lighting in Houdini for first half (on and off)
+  - Making tiny changes here and there
+  - Merged into master this day
+- Worked on fixing the modelling template for karmaboy and adding the new pass for first half (on and off)
