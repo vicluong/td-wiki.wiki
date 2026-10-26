@@ -287,6 +287,7 @@
 - Worked on draft deletion
 
 19/10/26:
+- Speaker at 10AM(?) - Robbie Beresford - Freelance rigger
 - Worked on direct farm submission
   - Fixing things given as notes by Andrew and Rowan
     - Shifting commands to a shell script
@@ -304,10 +305,12 @@
   - Fixing things given as notes by Andrew and Rowan
     - E.g. Unnecessary bash scripts, using the write slots/threads
   - Worked on multishot tool
+- Speaker at 2PM - Tyson Donnelly - VFX/Comp Supervisor at DNEG
 
 22/10/26:
 - Worked on direct farm submission (for the day and also after class)
   - Created multishot tool (and possibly throttled denoise threads)
+- Speakers at 2PM - Caitlin Procter and Kate Crisp - Netflix Animation (HR - Workplace Behaviour)
 
 26/10/26:
 - Fixed FML and review jobs not sending a contiguous sequence
