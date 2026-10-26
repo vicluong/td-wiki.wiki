@@ -278,3 +278,37 @@
   - Making tiny changes here and there
   - Merged into master this day
 - Worked on fixing the modelling template for karmaboy and adding the new pass for first half (on and off)
+
+14/10/26:
+- Worked on draft deletion
+  - Flagging renders to delete in the future to save space
+
+15/10/26:
+- Worked on draft deletion
+
+19/10/26:
+- Worked on direct farm submission
+  - Fixing things given as notes by Andrew and Rowan
+    - Shifting commands to a shell script
+    - Shots use their submission value rather than the current viewport context
+    - Linked ALA scheduler node values
+    - Correct service key expression
+
+20/10/26:
+- Worked on direct farm submission
+  - Fixing things given as notes by Andrew and Rowan
+    - E.g. Unnecessary bash scripts, using the write slots/threads
+
+21/10/26:
+- Worked on direct farm submission
+  - Fixing things given as notes by Andrew and Rowan
+    - E.g. Unnecessary bash scripts, using the write slots/threads
+  - Worked on multishot tool
+
+22/10/26:
+- Worked on direct farm submission (for the day and also after class)
+  - Created multishot tool (and possibly throttled denoise threads)
+
+26/10/26:
+- Fixed FML and review jobs not sending a contiguous sequence
+- Started working on adding LPE nodes for comp builder
